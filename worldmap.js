@@ -121,7 +121,6 @@ const kleuren = {
     //azie
     "siberie": "#1E5F8A",
     "noordoost-azie": "#1A4D6E",			
-    kaukasus: "#2A6B96", 				
     "china-oost-azie": "#3577A2", 		
     "indo-chinees": "#4183AE", 			
     "maleis-indonesisch": "#4D8FBA", 	
@@ -131,6 +130,7 @@ const kleuren = {
     japan: "#96C5DB", 			    
     
     //midden-oosten
+    kaukasus: "#8AA65C", 				
     anatolie: "#4AAD63",
 	levant: "#78BF75",
 	perzie: "#279B44",
@@ -192,11 +192,11 @@ const werelddeelPerRegio = {
     levant: "midden-oosten",
     perzie: "midden-oosten",
     "arabisch-schiereiland": "midden-oosten",
+    kaukasus: "midden-oosten",
 
     // Azië
     "siberie": "azie",
     "noordoost-azie": "azie",
-    kaukasus: "azie",
     "china-oost-azie": "azie",
     "indo-chinees": "azie",
     "maleis-indonesisch": "azie",
@@ -1064,11 +1064,11 @@ const regioFotos = {
     levant: "feature-levantAI.jpg",
     perzie: "feature-perzieAI.jpg",
     "arabisch-schiereiland": "feature-arabisch-schiereilandAI.jpg",
+    kaukasus: "feature-kaukasusAI.jpg",
 
     // Azië
     siberie: "feature-siberieAI.jpg",
     "noordoost-azie": "feature-noordoost-azieAI.jpg",
-    kaukasus: "feature-kaukasusAI.jpg",
     "centraal-aziatisch": "feature-centraal-azieAI.jpg",
     "china-oost-azie": "feature-china-oost-azieAI.jpg",
     japan: "feature-japanAI.jpg",

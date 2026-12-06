@@ -6,7 +6,7 @@
   "titel": "Xiaolongbao",
   "korteBeschrijving": "Chinese gestoomde deegpakketjes met een sappige varkensvulling en hete bouillon, geserveerd met zwarte rijstazijn en verse gember.",
   "beschrijving": "Xiaolongbao zijn een specialiteit uit de omgeving van Shanghai. Deze kleine, gestoomde deegpakketjes hebben een dunne, delicate buitenkant en een verrassende vulling van gekruid varkensgehakt en geurige bouillon. Het geheim zit in de bouillon, die eerst tot gelei wordt gemaakt en tijdens het stomen smelt tot een warme soep binnen in het deeg. De dumplings worden rechtstreeks uit het stoommandje geserveerd, met Chinese zwarte rijstazijn en fijne reepjes verse gember. Voorzichtig eten is belangrijk: de bouillon binnenin kan bijzonder heet zijn!",
-  "afbeelding": "images/recepten/XiaolongbaoAI.webp",
+  "afbeelding": "images/recepten/XiaolongbaoAI.png",
   "url": "recepten.html?id=xiaolongbao",
   "volgorde": 11,
   "regioVolgorde": {
@@ -16,7 +16,7 @@
   "bereidingstijdMinuten": 300,
   "moeilijkheid": "Moeilijk",
   "ingredienten": [
-    "200 ml krachtige kippen- of varkensbouillon",
+    "200 ml krachtige kippenbouillon",
     "50 ml koud water",
     "10 g gelatinepoeder",
     "180 g tarwebloem",

@@ -1,17 +1,13 @@
 {
   "sleutel": "feijoada",
-  "regios": [
-    "brazilie"
-  ],
+  "regios": ["brazilie"],
   "titel": "Feijoada completa – Brazilië",
   "korteBeschrijving": "Braziliaanse zwartebonenstoof met varkensvlees en rookworst, geserveerd met witte rijst, farofa, gebakken kool en sinaasappel.",
   "beschrijving": "Feijoada is een beroemde Braziliaanse zwartebonenstoof, vooral verbonden met Rio de Janeiro. Zwarte bonen garen langzaam met varkensvlees, gerookt spek, worst, laurier en knoflook tot een donker, vol en hartig gerecht. Onze iets lichtere versie gebruikt minder vlees en bonen en wordt compleet geserveerd met witte rijst, krokante farofa van cassavemeel, kort gebakken groene kool en frisse sinaasappelparten.",
   "afbeelding": "images/recepten/FeijoadaAI.webp",
   "url": "recepten.html?id=feijoada",
   "volgorde": 135,
-  "regioVolgorde": {
-    "brazilie": 0
-  },
+  "regioVolgorde": {"brazilie": 0},
   "porties": 4,
   "bereidingstijdMinuten": 210,
   "moeilijkheid": "Gemiddeld",
@@ -34,7 +30,7 @@
     "50 g voorgekookt of geroosterd cassavemeel (farinha de mandioca)",
     "15 g roomboter",
     "Voor de kool:",
-    "200 g bladkool of cavolo nero",
+    "200 g palmkool (cavolo nero)",
     "1 teen knoflook",
     "1 el zonnebloemolie",
     "Voor erbij:",
@@ -62,26 +58,8 @@
     "url": "https://avenidabrasil.nl/recipes/authentic-feijoada-recipe.html"
   },
   "extraBronnen": [
-    {
-      "receptTitel": "O Rio de Janeiro à mesa",
-      "auteur": null,
-      "kookboek": "Revista de História",
-      "jaar": null,
-      "url": "https://www.scielo.br/j/rh/a/pFnB7hLPMNj9f3rJBvXBjrv/"
-    },
-    {
-      "receptTitel": "Tipicamente nacional? A feijoada no Rio de Janeiro oitocentista",
-      "auteur": null,
-      "kookboek": "História & Perspectivas",
-      "jaar": 2018,
-      "url": "https://seer.ufu.br/index.php/historiaperspectivas/article/view/46643"
-    },
-    {
-      "receptTitel": "Prato nacional em caldo de 'fake news'",
-      "auteur": null,
-      "kookboek": "Fecomercio",
-      "jaar": null,
-      "url": "https://fecomercio.com.br/institucional/prato-nacional-em-caldo-de-fake-news/"
-    }
+    {"receptTitel":"O Rio de Janeiro à mesa","auteur":null,"kookboek":"Revista de História","jaar":null,"url":"https://www.scielo.br/j/rh/a/pFnB7hLPMNj9f3rJBvXBjrv/"},
+    {"receptTitel":"Tipicamente nacional? A feijoada no Rio de Janeiro oitocentista","auteur":null,"kookboek":"História & Perspectivas","jaar":2018,"url":"https://seer.ufu.br/index.php/historiaperspectivas/article/view/46643"},
+    {"receptTitel":"Prato nacional em caldo de 'fake news'","auteur":null,"kookboek":"Fecomercio","jaar":null,"url":"https://fecomercio.com.br/institucional/prato-nacional-em-caldo-de-fake-news/"}
   ]
 }

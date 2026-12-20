@@ -1,0 +1,1224 @@
+{
+  "reg:europa": {
+    "label": "Europa",
+    "kind": "regio",
+    "aliases": [],
+    "scope": "",
+    "parents": [],
+    "related": []
+  },
+  "reg:midden-oosten": {
+    "label": "Midden-Oosten",
+    "kind": "regio",
+    "aliases": [],
+    "scope": "",
+    "parents": [],
+    "related": []
+  },
+  "reg:azie": {
+    "label": "Azië",
+    "kind": "regio",
+    "aliases": [],
+    "scope": "",
+    "parents": [],
+    "related": []
+  },
+  "reg:afrika": {
+    "label": "Afrika",
+    "kind": "regio",
+    "aliases": [],
+    "scope": "",
+    "parents": [],
+    "related": []
+  },
+  "reg:noord-amerika": {
+    "label": "Noord-Amerika",
+    "kind": "regio",
+    "aliases": [],
+    "scope": "",
+    "parents": [],
+    "related": []
+  },
+  "reg:zuid-amerika": {
+    "label": "Latijns-Amerika",
+    "kind": "regio",
+    "aliases": [],
+    "scope": "",
+    "parents": [],
+    "related": []
+  },
+  "reg:oceanie": {
+    "label": "Oceanië",
+    "kind": "regio",
+    "aliases": [],
+    "scope": "",
+    "parents": [],
+    "related": []
+  },
+  "reg:balkan": {
+    "label": "Balkan",
+    "kind": "regio",
+    "aliases": [
+      "balkan",
+      "Kroatië",
+      "Slovenië",
+      "Servië",
+      "Bosnië en Herzegovina",
+      "Montenegro",
+      "Noord-Macedonië",
+      "Albanië",
+      "Kosovo",
+      "Bulgarije",
+      "Roemenië"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:europa"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Kroatië",
+      "Slovenië",
+      "Servië",
+      "Bosnië en Herzegovina",
+      "Montenegro",
+      "Noord-Macedonië",
+      "Albanië",
+      "Kosovo",
+      "Bulgarije",
+      "Roemenië"
+    ]
+  },
+  "reg:oost-centraal-europa": {
+    "label": "Oost-Centraal Europa",
+    "kind": "regio",
+    "aliases": [
+      "oost centraal europa",
+      "Polen",
+      "Tsjechië",
+      "Slowakije",
+      "Hongarije"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:europa"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Polen",
+      "Tsjechië",
+      "Slowakije",
+      "Hongarije"
+    ]
+  },
+  "reg:scandinavie": {
+    "label": "Noordse Wereld",
+    "kind": "regio",
+    "aliases": [
+      "scandinavie",
+      "Denemarken",
+      "Zweden",
+      "Noorwegen",
+      "Finland",
+      "IJsland",
+      "Faeröer"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:europa"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Denemarken",
+      "Zweden",
+      "Noorwegen",
+      "Finland",
+      "IJsland",
+      "Faeröer"
+    ]
+  },
+  "reg:britse-eilanden": {
+    "label": "Groot-Brittannië & Ierland",
+    "kind": "regio",
+    "aliases": [
+      "britse eilanden",
+      "Verenigd Koninkrijk",
+      "Engeland",
+      "Ierland"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:europa"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Verenigd Koninkrijk",
+      "Engeland",
+      "Ierland"
+    ]
+  },
+  "reg:germaans": {
+    "label": "Duitsland en de Benelux",
+    "kind": "regio",
+    "aliases": [
+      "germaans",
+      "Duitsland",
+      "Nederland",
+      "België",
+      "Luxemburg"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:europa"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Duitsland",
+      "Nederland",
+      "België",
+      "Luxemburg"
+    ]
+  },
+  "reg:midden-europa": {
+    "label": "Frankrijk en de Alpenlanden",
+    "kind": "regio",
+    "aliases": [
+      "midden europa",
+      "Frankrijk",
+      "Zwitserland",
+      "Oostenrijk"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:europa"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Frankrijk",
+      "Zwitserland",
+      "Oostenrijk"
+    ]
+  },
+  "reg:mediterraans": {
+    "label": "Zuid-Europa",
+    "kind": "regio",
+    "aliases": [
+      "mediterraans",
+      "Portugal",
+      "Spanje",
+      "Griekenland",
+      "Italië",
+      "Malta",
+      "Cyprus"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:europa"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Portugal",
+      "Spanje",
+      "Griekenland",
+      "Italië",
+      "Malta",
+      "Cyprus"
+    ]
+  },
+  "reg:noord-oost-europa": {
+    "label": "Noordoost-Europa",
+    "kind": "regio",
+    "aliases": [
+      "noord oost europa",
+      "Rusland",
+      "Belarus",
+      "Oekraïne",
+      "Moldavië",
+      "Estland",
+      "Letland",
+      "Litouwen"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:europa"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Rusland",
+      "Belarus",
+      "Oekraïne",
+      "Moldavië",
+      "Estland",
+      "Letland",
+      "Litouwen"
+    ]
+  },
+  "reg:anatolie": {
+    "label": "Anatolië",
+    "kind": "regio",
+    "aliases": [
+      "anatolie",
+      "Turkije"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:midden-oosten"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Turkije"
+    ]
+  },
+  "reg:levant": {
+    "label": "Levant en Mesopotamië",
+    "kind": "regio",
+    "aliases": [
+      "levant",
+      "Israël",
+      "Palestijnse gebieden",
+      "Libanon",
+      "Irak",
+      "Jordanië",
+      "Syrië"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:midden-oosten"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Israël",
+      "Palestijnse gebieden",
+      "Libanon",
+      "Irak",
+      "Jordanië",
+      "Syrië"
+    ]
+  },
+  "reg:perzie": {
+    "label": "Iran en Afghanistan",
+    "kind": "regio",
+    "aliases": [
+      "perzie",
+      "Iran",
+      "Afghanistan"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:midden-oosten"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Iran",
+      "Afghanistan"
+    ]
+  },
+  "reg:arabisch-schiereiland": {
+    "label": "Arabisch Schiereiland",
+    "kind": "regio",
+    "aliases": [
+      "arabisch schiereiland",
+      "Saoedi-Arabië",
+      "Jemen",
+      "Oman",
+      "Verenigde Arabische Emiraten",
+      "Qatar",
+      "Bahrein",
+      "Koeweit"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:midden-oosten"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Saoedi-Arabië",
+      "Jemen",
+      "Oman",
+      "Verenigde Arabische Emiraten",
+      "Qatar",
+      "Bahrein",
+      "Koeweit"
+    ]
+  },
+  "reg:kaukasus": {
+    "label": "Kaukasus",
+    "kind": "regio",
+    "aliases": [
+      "kaukasus",
+      "Armenië",
+      "Georgië",
+      "Azerbeidzjan"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:midden-oosten"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Armenië",
+      "Georgië",
+      "Azerbeidzjan"
+    ]
+  },
+  "reg:siberie": {
+    "label": "Siberië",
+    "kind": "regio",
+    "aliases": [
+      "siberie",
+      "Rusland"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:azie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Rusland"
+    ]
+  },
+  "reg:noordoost-azie": {
+    "label": "Noordoost-Azië",
+    "kind": "regio",
+    "aliases": [
+      "noordoost azie",
+      "Rusland",
+      "China"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:azie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Rusland",
+      "China"
+    ]
+  },
+  "reg:china-oost-azie": {
+    "label": "China en het Koreaanse Schiereiland",
+    "kind": "regio",
+    "aliases": [
+      "china oost azie",
+      "China",
+      "Taiwan",
+      "Noord-Korea",
+      "Zuid-Korea"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:azie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "China",
+      "Taiwan",
+      "Noord-Korea",
+      "Zuid-Korea"
+    ]
+  },
+  "reg:indo-chinees": {
+    "label": "Vasteland van Zuidoost-Azië",
+    "kind": "regio",
+    "aliases": [
+      "indo chinees",
+      "Vietnam",
+      "Laos",
+      "Cambodja",
+      "Thailand",
+      "Myanmar (Birma)"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:azie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Vietnam",
+      "Laos",
+      "Cambodja",
+      "Thailand",
+      "Myanmar (Birma)"
+    ]
+  },
+  "reg:maleis-indonesisch": {
+    "label": "Maritiem Zuidoost-Azië",
+    "kind": "regio",
+    "aliases": [
+      "maleis indonesisch",
+      "Indonesië",
+      "Maleisië",
+      "Brunei",
+      "Oost-Timor"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:azie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Indonesië",
+      "Maleisië",
+      "Brunei",
+      "Oost-Timor"
+    ]
+  },
+  "reg:filipijns": {
+    "label": "Filipijnen",
+    "kind": "regio",
+    "aliases": [
+      "filipijns",
+      "Filipijnen"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:azie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Filipijnen"
+    ]
+  },
+  "reg:zuid-aziatisch": {
+    "label": "Zuid-Azië",
+    "kind": "regio",
+    "aliases": [
+      "zuid aziatisch",
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Sri Lanka",
+      "Nepal",
+      "Bhutan",
+      "Maldiven"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:azie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Sri Lanka",
+      "Nepal",
+      "Bhutan",
+      "Maldiven"
+    ]
+  },
+  "reg:centraal-aziatisch": {
+    "label": "Centraal-Azië en Mongolië",
+    "kind": "regio",
+    "aliases": [
+      "centraal aziatisch",
+      "Kazachstan",
+      "Oezbekistan",
+      "Kirgizië",
+      "Tadzjikistan",
+      "Turkmenistan",
+      "Mongolië",
+      "China"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:azie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Kazachstan",
+      "Oezbekistan",
+      "Kirgizië",
+      "Tadzjikistan",
+      "Turkmenistan",
+      "Mongolië",
+      "China"
+    ]
+  },
+  "reg:japan": {
+    "label": "Japan",
+    "kind": "regio",
+    "aliases": [
+      "japan",
+      "Japan"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:azie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Japan"
+    ]
+  },
+  "reg:maghreb": {
+    "label": "Maghreb",
+    "kind": "regio",
+    "aliases": [
+      "maghreb",
+      "Marokko",
+      "Algerije",
+      "Tunesië",
+      "Libië",
+      "Westelijke Sahara"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:afrika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Marokko",
+      "Algerije",
+      "Tunesië",
+      "Libië",
+      "Westelijke Sahara"
+    ]
+  },
+  "reg:nijlvallei": {
+    "label": "Nijlvallei",
+    "kind": "regio",
+    "aliases": [
+      "nijlvallei",
+      "Egypte",
+      "Soedan"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:afrika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Egypte",
+      "Soedan"
+    ]
+  },
+  "reg:sahel": {
+    "label": "Sahel",
+    "kind": "regio",
+    "aliases": [
+      "sahel",
+      "Mauritanië",
+      "Mali",
+      "Niger",
+      "Tsjaad",
+      "Burkina Faso",
+      "Gambia",
+      "Senegal"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:afrika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Mauritanië",
+      "Mali",
+      "Niger",
+      "Tsjaad",
+      "Burkina Faso",
+      "Gambia",
+      "Senegal"
+    ]
+  },
+  "reg:west-afrika": {
+    "label": "West-Afrika",
+    "kind": "regio",
+    "aliases": [
+      "west afrika",
+      "Guinee",
+      "Guinee-Bissau",
+      "Sierra Leone",
+      "Liberia",
+      "Ivoorkust",
+      "Ghana",
+      "Togo",
+      "Benin",
+      "Nigeria",
+      "Kaapverdië"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:afrika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Guinee",
+      "Guinee-Bissau",
+      "Sierra Leone",
+      "Liberia",
+      "Ivoorkust",
+      "Ghana",
+      "Togo",
+      "Benin",
+      "Nigeria",
+      "Kaapverdië"
+    ]
+  },
+  "reg:hoorn-van-afrika": {
+    "label": "Hoorn van Afrika",
+    "kind": "regio",
+    "aliases": [
+      "hoorn van afrika",
+      "Ethiopië",
+      "Eritrea",
+      "Djibouti",
+      "Somalië"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:afrika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Ethiopië",
+      "Eritrea",
+      "Djibouti",
+      "Somalië"
+    ]
+  },
+  "reg:centraal-afrika": {
+    "label": "Centraal-Afrika",
+    "kind": "regio",
+    "aliases": [
+      "centraal afrika",
+      "Kameroen",
+      "Centraal-Afrikaanse Republiek",
+      "Congo-Brazzaville",
+      "Congo-Kinshasa",
+      "Equatoriaal-Guinea",
+      "Gabon",
+      "Sao Tomé en Principe",
+      "Angola"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:afrika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Kameroen",
+      "Centraal-Afrikaanse Republiek",
+      "Congo-Brazzaville",
+      "Congo-Kinshasa",
+      "Equatoriaal-Guinea",
+      "Gabon",
+      "Sao Tomé en Principe",
+      "Angola"
+    ]
+  },
+  "reg:oost-afrika": {
+    "label": "Oost-Afrika en de Grote Meren",
+    "kind": "regio",
+    "aliases": [
+      "oost afrika",
+      "Kenia",
+      "Oeganda",
+      "Tanzania",
+      "Rwanda",
+      "Burundi",
+      "Zuid-Soedan"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:afrika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Kenia",
+      "Oeganda",
+      "Tanzania",
+      "Rwanda",
+      "Burundi",
+      "Zuid-Soedan"
+    ]
+  },
+  "reg:zuidelijk-afrika": {
+    "label": "Zuidelijk Afrika",
+    "kind": "regio",
+    "aliases": [
+      "zuidelijk afrika",
+      "Namibië",
+      "Botswana",
+      "Lesotho",
+      "Eswatini",
+      "Zuid-Afrika"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:afrika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Namibië",
+      "Botswana",
+      "Lesotho",
+      "Eswatini",
+      "Zuid-Afrika"
+    ]
+  },
+  "reg:zambezi-zuidoost-afrika": {
+    "label": "Zambezi en Zuidoost-Afrika",
+    "kind": "regio",
+    "aliases": [
+      "zambezi zuidoost afrika",
+      "Zambia",
+      "Zimbabwe",
+      "Malawi",
+      "Mozambique"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:afrika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Zambia",
+      "Zimbabwe",
+      "Malawi",
+      "Mozambique"
+    ]
+  },
+  "reg:eilanden-indische-oceaan": {
+    "label": "Eilanden van de Indische Oceaan",
+    "kind": "regio",
+    "aliases": [
+      "eilanden indische oceaan",
+      "Madagaskar",
+      "Réunion",
+      "Mayotte",
+      "Comoren",
+      "Seychellen",
+      "Mauritius"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:afrika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Madagaskar",
+      "Réunion",
+      "Mayotte",
+      "Comoren",
+      "Seychellen",
+      "Mauritius"
+    ]
+  },
+  "reg:arctische-wereld": {
+    "label": "Arctische Wereld",
+    "kind": "regio",
+    "aliases": [
+      "arctische wereld",
+      "Groenland",
+      "Verenigde Staten",
+      "Alaska",
+      "Canada"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:noord-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Groenland",
+      "Verenigde Staten",
+      "Alaska",
+      "Canada"
+    ]
+  },
+  "reg:canada": {
+    "label": "Canada",
+    "kind": "regio",
+    "aliases": [
+      "canada",
+      "Canada"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:noord-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Canada"
+    ]
+  },
+  "reg:verenigde-staten": {
+    "label": "Verenigde Staten",
+    "kind": "regio",
+    "aliases": [
+      "verenigde staten",
+      "Verenigde Staten"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:noord-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Verenigde Staten"
+    ]
+  },
+  "reg:mexicaans": {
+    "label": "Mexico",
+    "kind": "regio",
+    "aliases": [
+      "mexicaans",
+      "Mexico"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:zuid-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Mexico"
+    ]
+  },
+  "reg:centraal-amerika": {
+    "label": "Centraal-Amerika",
+    "kind": "regio",
+    "aliases": [
+      "centraal amerika",
+      "Belize",
+      "Guatemala",
+      "Honduras",
+      "El Salvador",
+      "Nicaragua",
+      "Costa Rica",
+      "Panama"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:zuid-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Belize",
+      "Guatemala",
+      "Honduras",
+      "El Salvador",
+      "Nicaragua",
+      "Costa Rica",
+      "Panama"
+    ]
+  },
+  "reg:caribisch": {
+    "label": "Caribisch Gebied",
+    "kind": "regio",
+    "aliases": [
+      "caribisch",
+      "Cuba",
+      "Dominicaanse Republiek",
+      "Haïti",
+      "Jamaica",
+      "Aruba",
+      "Anguilla",
+      "Saint-Barthélemy",
+      "Bermuda",
+      "Barbados",
+      "Curaçao",
+      "Dominica",
+      "Grenada",
+      "Saint Lucia",
+      "Saint-Martin",
+      "Montserrat",
+      "Sint-Maarten",
+      "Saint Vincent en de Grenadines",
+      "Britse Maagdeneilanden",
+      "Caribisch Nederland",
+      "Martinique",
+      "Antigua en Barbuda",
+      "Saint Kitts en Nevis",
+      "Puerto Rico",
+      "Trinidad en Tobago",
+      "Bahama’s",
+      "Kaaimaneilanden",
+      "Guadeloupe",
+      "Turks- en Caicoseilanden",
+      "Amerikaanse Maagdeneilanden"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:zuid-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Cuba",
+      "Dominicaanse Republiek",
+      "Haïti",
+      "Jamaica",
+      "Aruba",
+      "Anguilla",
+      "Saint-Barthélemy",
+      "Bermuda",
+      "Barbados",
+      "Curaçao",
+      "Dominica",
+      "Grenada",
+      "Saint Lucia",
+      "Saint-Martin",
+      "Montserrat",
+      "Sint-Maarten",
+      "Saint Vincent en de Grenadines",
+      "Britse Maagdeneilanden",
+      "Caribisch Nederland",
+      "Martinique",
+      "Antigua en Barbuda",
+      "Saint Kitts en Nevis",
+      "Puerto Rico",
+      "Trinidad en Tobago",
+      "Bahama’s",
+      "Kaaimaneilanden",
+      "Guadeloupe",
+      "Turks- en Caicoseilanden",
+      "Amerikaanse Maagdeneilanden"
+    ]
+  },
+  "reg:andes": {
+    "label": "Andeslanden en Pacifische kust",
+    "kind": "regio",
+    "aliases": [
+      "andes",
+      "Colombia",
+      "Ecuador",
+      "Peru",
+      "Bolivia"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:zuid-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Colombia",
+      "Ecuador",
+      "Peru",
+      "Bolivia"
+    ]
+  },
+  "reg:brazilie": {
+    "label": "Brazilië",
+    "kind": "regio",
+    "aliases": [
+      "brazilie",
+      "Brazilië"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:zuid-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Brazilië"
+    ]
+  },
+  "reg:amazone-guyanas": {
+    "label": "Guyana's en Caribisch Noord-Zuid-Amerika",
+    "kind": "regio",
+    "aliases": [
+      "amazone guyanas",
+      "Frans-Guyana",
+      "Guyana",
+      "Suriname",
+      "Venezuela"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:zuid-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Frans-Guyana",
+      "Guyana",
+      "Suriname",
+      "Venezuela"
+    ]
+  },
+  "reg:amazonegebied": {
+    "label": "Amazonegebied",
+    "kind": "regio",
+    "aliases": [
+      "amazonegebied",
+      "Brazilië",
+      "Peru",
+      "Colombia",
+      "Ecuador",
+      "Bolivia"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:zuid-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Brazilië",
+      "Peru",
+      "Colombia",
+      "Ecuador",
+      "Bolivia"
+    ]
+  },
+  "reg:pampas": {
+    "label": "Pampas, Río de la Plata & Guaranígebied",
+    "kind": "regio",
+    "aliases": [
+      "pampas",
+      "Argentinië",
+      "Uruguay",
+      "Paraguay"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:zuid-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Argentinië",
+      "Uruguay",
+      "Paraguay"
+    ]
+  },
+  "reg:chili-patagonie": {
+    "label": "Chili & Patagonië",
+    "kind": "regio",
+    "aliases": [
+      "chili patagonie",
+      "Chili",
+      "Argentinië",
+      "Falklandeilanden"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:zuid-amerika"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Chili",
+      "Argentinië",
+      "Falklandeilanden"
+    ]
+  },
+  "reg:australie": {
+    "label": "Australië",
+    "kind": "regio",
+    "aliases": [
+      "australie",
+      "Australië"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:oceanie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Australië"
+    ]
+  },
+  "reg:nieuw-zeeland": {
+    "label": "Nieuw-Zeeland",
+    "kind": "regio",
+    "aliases": [
+      "nieuw zeeland",
+      "Nieuw-Zeeland"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:oceanie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Nieuw-Zeeland"
+    ]
+  },
+  "reg:melanesie": {
+    "label": "Melanesië",
+    "kind": "regio",
+    "aliases": [
+      "melanesie",
+      "Papoea-Nieuw-Guinea",
+      "Fiji",
+      "Vanuatu",
+      "Salomonseilanden",
+      "Nieuw-Caledonië"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:oceanie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Papoea-Nieuw-Guinea",
+      "Fiji",
+      "Vanuatu",
+      "Salomonseilanden",
+      "Nieuw-Caledonië"
+    ]
+  },
+  "reg:polynesie": {
+    "label": "Polynesië",
+    "kind": "regio",
+    "aliases": [
+      "polynesie",
+      "Samoa",
+      "Tonga",
+      "Tuvalu",
+      "Frans-Polynesië",
+      "Amerikaans-Samoa",
+      "Cookeilanden",
+      "Niue",
+      "Tokelau",
+      "Wallis en Futuna",
+      "Pitcairneilanden",
+      "Hawaï",
+      "Hawaii",
+      "Verenigde Staten"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:oceanie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Samoa",
+      "Tonga",
+      "Tuvalu",
+      "Frans-Polynesië",
+      "Amerikaans-Samoa",
+      "Cookeilanden",
+      "Niue",
+      "Tokelau",
+      "Wallis en Futuna",
+      "Pitcairneilanden",
+      "Hawaï",
+      "Hawaii",
+      "Verenigde Staten"
+    ]
+  },
+  "reg:micronesie": {
+    "label": "Micronesië",
+    "kind": "regio",
+    "aliases": [
+      "micronesie",
+      "Guam",
+      "Marshalleilanden",
+      "Nauru",
+      "Palau",
+      "Noordelijke Marianen",
+      "Micronesia"
+    ],
+    "scope": "",
+    "parents": [
+      "reg:oceanie"
+    ],
+    "related": [],
+    "countryAliases": [
+      "Guam",
+      "Marshalleilanden",
+      "Nauru",
+      "Palau",
+      "Noordelijke Marianen",
+      "Micronesia"
+    ]
+  }
+}

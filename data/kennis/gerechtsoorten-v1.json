@@ -1,0 +1,1001 @@
+{
+  "versie": "1",
+  "datum": "2026-12-18",
+  "schemaUri": "https://casnickoke.github.io/worldcuisine/ontology/gerechtsoortenSchema",
+  "concepten": {
+    "GT-01": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-01",
+      "label": "Maaltijdsoep",
+      "scopeNote": "Gerecht met een smaakdragende vloeibare basis en voldoende vullende bestanddelen om als hoofdmaaltijd te dienen. De vloeibare basis is wezenlijk voor zowel de smaak als de wijze waarop het gerecht wordt gegeten."
+    },
+    "GT-02": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-02",
+      "label": "Stoofgerecht",
+      "scopeNote": "Gerecht waarvan de centrale bestanddelen gedurende enige tijd op relatief lage temperatuur in een beperkte hoeveelheid vocht, saus of eigen kookvocht garen. Het stoven is kenmerkend voor de identiteit van het gerecht."
+    },
+    "GT-03": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-03",
+      "label": "Curry",
+      "scopeNote": "Gerecht dat behoort tot een culinaire currytraditie, waarbij een karakteristieke combinatie van specerijen en/of aromatische ingrediënten bepalend is voor het smaakprofiel. De aanwezigheid van specifieke specerijen, kokosmelk, een kruidenpasta of een vloeibare saus is geen noodzakelijke voorwaarde."
+    },
+    "GT-04": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-04",
+      "label": "Ovenschotel",
+      "scopeNote": "Samengesteld gerecht waarvan de centrale bestanddelen gezamenlijk als één geheel in de oven worden gegaard of afgebakken en vervolgens in die samenstelling worden gegeten, eventueel na toevoeging van garnering of andere afwerking. Het afzonderlijk bereiden van maaltijdcomponenten in de oven is onvoldoende om het gerecht als ovenschotel te classificeren."
+    },
+    "GT-05": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-05",
+      "label": "Hartige taart en pastei",
+      "scopeNote": "Gerecht waarbij een uit deeg bereide bodem met opstaande rand en/of een gedeeltelijke of volledige deegomhulling een hartige vulling bevat. De combinatie van deeg en vulling vormt een samenhangend geheel, waarbij het deeg na bereiding doorgaans een stevige, brosse, krokante of bladerige structuur heeft. Het gerecht kan als één groot geheel of in afzonderlijke porties worden bereid."
+    },
+    "GT-07": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-07",
+      "label": "Gevuld brood",
+      "scopeNote": "Gerecht bestaande uit brood of broodachtig deeg waarin een hartige vulling is opgenomen. Het deeg en de vulling vormen samen een geheel, waarbij de broodstructuur kenmerkend is voor de identiteit van het gerecht. Het deeg kan gerezen of ongerezen zijn en kan worden gebakken, gefrituurd of gestoomd."
+    },
+    "GT-08": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-08",
+      "label": "Gevulde deegknoedel",
+      "scopeNote": "Gerecht bestaande uit afzonderlijke deegpakketjes waarin een hartige vulling is ingesloten door een relatief dunne, doorgaans ongerezen deegomhulling. De deegomhulling heeft na bereiding veelal een soepele, pasta-achtige structuur in plaats van een broodachtige, brosse of bladerige structuur. De deegknoedels kunnen worden gekookt, gestoomd, gebakken of met een combinatie van deze technieken worden bereid."
+    },
+    "GT-10": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-10",
+      "label": "Hartige pannenkoek",
+      "scopeNote": "Gerecht waarbij een platte, door het bakken van beslag verkregen bereiding een identiteitsbepalend onderdeel van de hoofdmaaltijd vormt. Hartige ingrediënten kunnen in het beslag worden verwerkt, tijdens het bakken worden toegevoegd of na het bakken als beleg of vulling worden aangebracht."
+    },
+    "GT-11": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-11",
+      "label": "Rijstgerecht",
+      "scopeNote": "Gerecht waarin rijst een identiteitsbepalende maaltijdcomponent vormt. De rijst kan gezamenlijk met andere ingrediënten worden bereid of afzonderlijk worden bereid en vervolgens met andere componenten tot het gerecht worden samengevoegd. Gerechten waarbij rijst uitsluitend als bijgerecht wordt geserveerd, vallen hier niet onder."
+    },
+    "GT-12": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-12",
+      "label": "Pasta- en noedelgerecht",
+      "scopeNote": "Gerecht waarin pasta of noedels een identiteitsbepalende maaltijdcomponent vormen. De pasta of noedels kunnen gezamenlijk met andere ingrediënten worden bereid of afzonderlijk worden bereid en vervolgens met andere componenten tot het gerecht worden samengevoegd. Gerechten waarbij pasta of noedels uitsluitend als bijgerecht worden geserveerd, vallen hier niet onder."
+    },
+    "GT-13": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-13",
+      "label": "Roerbakgerecht",
+      "scopeNote": "Gerecht waarbij centrale bestanddelen gedurende relatief korte tijd op hoge temperatuur en onder regelmatig omscheppen worden gebakken, doorgaans in een beperkte hoeveelheid vet. Deze bereidingswijze is bepalend voor de identiteit van het gerecht en de eigenschappen van de gegaarde bestanddelen. Het roerbakken van uitsluitend ondersteunende ingrediënten of bijgerechten is onvoldoende voor deze classificatie."
+    },
+    "GT-14": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-14",
+      "label": "Grillgerecht",
+      "scopeNote": "Gerecht waarbij een of meer centrale bestanddelen door directe stralingswarmte of contact met een sterk verhit grilloppervlak worden gegaard en/of gebruind, waarbij de grillbereiding bepalend is voor de identiteit van het gerecht. Het grillen kan plaatsvinden boven houtskool, op een barbecue, onder een ovengrill of in een grillpan. Het uitsluitend grillen van bijgerechten of garneringen, of het kort grillen als afwerkingsstap, is onvoldoende voor deze classificatie."
+    },
+    "GT-15": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-15",
+      "label": "Braad- en roostergerecht",
+      "scopeNote": "Gerecht waarbij een of meer centrale bestanddelen door droge warmte worden gegaard in aanwezigheid van toegevoegd of uit de bestanddelen zelf vrijkomend vet. Bruining van de buitenzijde en de ontwikkeling van braad- en roosteraroma's zijn kenmerkend voor de identiteit van het gerecht. Het braden of roosteren kan plaatsvinden in een oven, pan of aan een spit. Het kort aanbraden als voorbereiding op een andere kenmerkende bereidingswijze, of het uitsluitend roosteren als afwerkingsstap, is onvoldoende voor deze classificatie."
+    },
+    "GT-16": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-16",
+      "label": "Gerecht met krokante buitenlaag",
+      "scopeNote": "Gerecht waarbij een of meer centrale bestanddelen worden gekenmerkt door een krokante buitenlaag die ontstaat door het aanbrengen en garen van een paneerlaag, beslaglaag of andere omhulling, dan wel door een specifiek op krokantheid gerichte bewerking en garing van de eigen buitenlaag. De krokante buitenlaag is bepalend voor de identiteit en eetervaring van het gerecht. Krokantheid die uitsluitend als bijkomend effect van bakken of roosteren ontstaat, is onvoldoende."
+    },
+    "GT-17a": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-17a",
+      "label": "Gehaktgerecht",
+      "scopeNote": "Gerecht waarbij uit gehakt vlees of vis afzonderlijke porties worden gevormd en gegaard, waarbij de gevormde gehaktbereiding een identiteitsbepalende maaltijdcomponent vormt. De porties kunnen verschillende vormen hebben, zoals balletjes, rolletjes en schijven. Gerechten waarbij gehakt uitsluitend rul wordt gebakken of als vulling wordt gebruikt, vallen hier niet onder."
+    },
+    "GT-18": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-18",
+      "label": "Stamppot en pureegerecht",
+      "scopeNote": "Gerecht waarbij een of meer door stampen, prakken of pureren verwerkte plantaardige ingrediënten een identiteitsbepalende maaltijdcomponent vormen. Deze ingrediënten kunnen onderling worden gecombineerd, worden gemengd met dierlijke ingrediënten of worden gecombineerd met afzonderlijk bereide maaltijdcomponenten. Gerechten waarbij een puree uitsluitend als bijgerecht wordt geserveerd, vallen hier niet onder. Interpretatie: puree uitsluitend als saus- of soepbasis, vulling of bindmiddel is onvoldoende."
+    },
+    "GT-19": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-19",
+      "label": "Maaltijdsalade",
+      "scopeNote": "Gerecht waarbij een combinatie van doorgaans afzonderlijk herkenbare ingrediënten, rauw en/of gegaard, gezamenlijk een salade vormt die als hoofdmaaltijd wordt gegeten. De ingrediënten kunnen worden gemengd of naast elkaar worden gerangschikt en eventueel worden gecombineerd met een dressing of saus. De salade kan koud, lauwwarm of warm worden gegeten. Een begeleidende salade of een combinatie van afzonderlijke maaltijdcomponenten op een identiteitsbepalende zetmeelbodem is onvoldoende voor deze classificatie."
+    },
+    "GT-20": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-20",
+      "label": "Gemarineerd rauw visgerecht",
+      "scopeNote": "Gerecht waarbij ongegaarde vis en/of zeevruchten in combinatie met een marinade of dressing een identiteitsbepalende maaltijdcomponent vormen. De marinade kan zure bestanddelen bevatten die de structuur en eigenschappen van de vis of zeevruchten veranderen zonder verhitting."
+    },
+    "GT-22": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-22",
+      "label": "Gerecht gegaard in een pakket",
+      "scopeNote": "Gerecht waarbij een of meer centrale bestanddelen vóór het garen worden verpakt in een eetbare of niet-eetbare omhulling, bijvoorbeeld van koolbladeren, wijnbladeren, bananenbladeren of aluminiumfolie. De omhulling creëert een eigen bereidingsomgeving waarin vocht, warmte en aroma's grotendeels behouden blijven. Het garen in het pakket is bepalend voor de identiteit van het gerecht. Het uitsluitend verpakken voor transport, presentatie of warmhouden valt hier niet onder."
+    },
+    "GT-23": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-23",
+      "label": "Broodgerecht",
+      "scopeNote": "Gerecht waarbij brood, platbrood of een vergelijkbare broodachtige bereiding in combinatie met andere ingrediënten een identiteitsbepalende maaltijdcomponent vormt. Het brood kan dienen als drager, omhulling, serveerondergrond of hulpmiddel voor het opscheppen van andere maaltijdcomponenten. Brood en overige ingrediënten kunnen afzonderlijk of gezamenlijk worden bereid. Brood dat uitsluitend als bijgerecht wordt geserveerd, valt hier niet onder."
+    },
+    "GT-24": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-24",
+      "label": "Stoommaaltijd",
+      "scopeNote": "Gerecht waarbij meerdere centrale maaltijdcomponenten gezamenlijk in een afgesloten, vochtige bereidingsomgeving worden gegaard, waarbij stoom een wezenlijke rol speelt in de warmteoverdracht. Het gezamenlijk garen van de maaltijdcomponenten is kenmerkend voor de identiteit van het gerecht."
+    },
+    "GT-25": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-25",
+      "label": "Kaasgerecht",
+      "scopeNote": "Gerecht waarin kaas een identiteitsbepalende maaltijdcomponent vormt, zelfstandig of als wezenlijk bestanddeel van een vulling, saus, omhulling of andere geïntegreerde bereiding. De kaas kan koud, verwarmd of gesmolten worden toegepast. Gerechten waarbij kaas uitsluitend als smaakaccent, garnering, ondersteunend ingrediënt of ondergeschikt bijgerecht wordt gebruikt, vallen hier niet onder."
+    },
+    "GT-26": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-26",
+      "label": "Polenta-achtig gerecht",
+      "scopeNote": "Gerecht waarin een door het garen van zetmeelrijk meel (zoals maïsmeel, cassavemeel of gierstmeel) in vocht verkregen zachte, stevige of elastische massa een identiteitsbepalende maaltijdcomponent vormt. Deze bereiding kan worden gecombineerd met afzonderlijk bereide maaltijdcomponenten. Gerechten waarbij het meel uitsluitend als bindmiddel, paneermiddel of ondersteunend ingrediënt wordt gebruikt, vallen hier niet onder."
+    },
+    "GT-27": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-27",
+      "label": "Driecomponentenmaaltijd",
+      "scopeNote": "Gerecht waarbij een zetmeelcomponent, een groentecomponent en een eiwitcomponent afzonderlijk herkenbare en doorgaans afzonderlijk bereide centrale maaltijdcomponenten vormen. De combinatie van deze drie typen, die min of meer gelijkwaardig zijn, is bepalend voor de uiteindelijke maaltijdstructuur. De culinaire rol binnen het specifieke gerecht is leidend, niet uitsluitend de taxonomische of voedingskundige classificatie. De aanwezigheid van drie typen ingrediënten in een geïntegreerde bereiding of van ondergeschikte bijgerechten is onvoldoende."
+    },
+    "GT-28": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-28",
+      "label": "Aardappelachtig gerecht",
+      "scopeNote": "Gerecht waarin aardappelen of culinair vergelijkbare zetmeelrijke plantaardige ingrediënten (zoals zoete aardappel, yam, taro, cassave en groene bakbanaan) een identiteitsbepalende maaltijdcomponent vormen. Deze ingrediënten kunnen gezamenlijk met andere ingrediënten worden bereid of afzonderlijk worden bereid en vervolgens met andere componenten tot het gerecht worden samengevoegd. Gerechten waarbij deze ingrediënten uitsluitend als bijgerecht worden geserveerd, vallen hier niet onder. Bereidingen waarbij de kenmerkende maaltijdcomponent wordt verkregen door het garen van meel in vocht, zoals Fufu van cassavemeel, worden afzonderlijk geclassificeerd."
+    },
+    "GT-29": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-29",
+      "label": "Peulvruchtengerecht",
+      "scopeNote": "Gerecht waarin peulvruchten een identiteitsbepalende maaltijdcomponent vormen. Gerechten waarbij peulvruchten uitsluitend als bijgerecht, smaakmaker of ondersteunend bestanddeel worden gebruikt, vallen hier niet onder."
+    },
+    "GT-30": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-30",
+      "label": "Couscousachtig gerecht",
+      "scopeNote": "Gerecht waarin een bereiding van losse, zetmeelrijke korrels een identiteitsbepalende maaltijdcomponent vormt, vergelijkbaar met de culinaire toepassing van couscous. De korrels kunnen bestaan uit hele of gebroken graankorrels of uit gevormde korrels, bijvoorbeeld van tarwe of cassave. Rijstgerechten, pasta- en noedelgerechten en polenta-achtige gerechten worden afzonderlijk geclassificeerd. Gerechten waarbij de korrelbereiding uitsluitend als bijgerecht wordt geserveerd, vallen hier niet onder."
+    },
+    "GT-32": {
+      "uri": "https://casnickoke.github.io/worldcuisine/id/gerechtsoort/GT-32",
+      "label": "Knoedelgerecht",
+      "scopeNote": "Gerecht waarbij uit een zetmeelrijke deegmassa afzonderlijke ongevulde porties worden gevormd en door koken of stomen worden gegaard. De knoedels vormen een identiteitsbepalende maaltijdcomponent. De deegmassa kan onder andere worden bereid uit meel, aardappelen of brood en kan gerezen of ongerezen zijn. De knoedels kunnen in hun geheel of in plakken worden geserveerd. Gevulde deegknoedels worden afzonderlijk geclassificeerd onder GT-08."
+    }
+  },
+  "recepten": {
+    "aardappelenBospaddenstoelen": [
+      "GT-02",
+      "GT-04",
+      "GT-28"
+    ],
+    "acaraje": [
+      "GT-16",
+      "GT-29"
+    ],
+    "adobo": [
+      "GT-02"
+    ],
+    "amiwo": [
+      "GT-14",
+      "GT-15",
+      "GT-26"
+    ],
+    "amok": [
+      "GT-02",
+      "GT-03"
+    ],
+    "arcticCharBannock": [
+      "GT-27"
+    ],
+    "asado": [
+      "GT-14"
+    ],
+    "aussieBBQ": [
+      "GT-14",
+      "GT-27"
+    ],
+    "bacalao": [
+      "GT-02"
+    ],
+    "bacalhau": [
+      "GT-28"
+    ],
+    "barbecueRibs": [
+      "GT-02"
+    ],
+    "barramundi": [
+      "GT-16",
+      "GT-27"
+    ],
+    "bibimbap": [
+      "GT-11"
+    ],
+    "blaffDePoisson": [
+      "GT-27"
+    ],
+    "blini": [
+      "GT-10"
+    ],
+    "bloteBilletjes": [
+      "GT-18",
+      "GT-28"
+    ],
+    "bolani": [
+      "GT-07",
+      "GT-16",
+      "GT-28"
+    ],
+    "borsjtsj": [
+      "GT-01"
+    ],
+    "braai": [
+      "GT-14",
+      "GT-15",
+      "GT-23",
+      "GT-27"
+    ],
+    "bratwurst": [
+      "GT-15",
+      "GT-27"
+    ],
+    "bunnyChow": [
+      "GT-02",
+      "GT-03",
+      "GT-23"
+    ],
+    "caldeiradaDeTambaqui": [
+      "GT-02",
+      "GT-27"
+    ],
+    "calulu": [
+      "GT-02",
+      "GT-27",
+      "GT-28"
+    ],
+    "caribouStew": [
+      "GT-02",
+      "GT-23"
+    ],
+    "cevapi": [
+      "GT-14",
+      "GT-17a",
+      "GT-23"
+    ],
+    "ceviche": [
+      "GT-20",
+      "GT-27"
+    ],
+    "chambo": [
+      "GT-15",
+      "GT-26",
+      "GT-27"
+    ],
+    "chicagoDeepDishPizza": [
+      "GT-04",
+      "GT-05",
+      "GT-25"
+    ],
+    "chickenFricot": [
+      "GT-01",
+      "GT-24",
+      "GT-28",
+      "GT-32"
+    ],
+    "cookUpRice": [
+      "GT-11"
+    ],
+    "coqAuVin": [
+      "GT-02"
+    ],
+    "corderoPatagonico": [
+      "GT-02",
+      "GT-15",
+      "GT-27"
+    ],
+    "couscous": [
+      "GT-02",
+      "GT-27",
+      "GT-30"
+    ],
+    "curantoEnOlla": [
+      "GT-02",
+      "GT-24",
+      "GT-32"
+    ],
+    "damaGurasa": [
+      "GT-02",
+      "GT-10",
+      "GT-23"
+    ],
+    "dambou": [
+      "GT-14",
+      "GT-27",
+      "GT-30"
+    ],
+    "daraba": [
+      "GT-02",
+      "GT-10",
+      "GT-23"
+    ],
+    "dhollPuri": [
+      "GT-02",
+      "GT-03",
+      "GT-07",
+      "GT-23",
+      "GT-29"
+    ],
+    "di-san-xian": [
+      "GT-13",
+      "GT-28"
+    ],
+    "dimlama": [
+      "GT-02",
+      "GT-24",
+      "GT-27"
+    ],
+    "dolma": [
+      "GT-02",
+      "GT-22"
+    ],
+    "doroWat": [
+      "GT-02",
+      "GT-10",
+      "GT-23"
+    ],
+    "empanadasTucumanas": [
+      "GT-04",
+      "GT-05"
+    ],
+    "falafel": [
+      "GT-16",
+      "GT-23",
+      "GT-29"
+    ],
+    "feijoada": [
+      "GT-02",
+      "GT-27",
+      "GT-29"
+    ],
+    "fesenjan": [
+      "GT-02"
+    ],
+    "fettuccineAlfredo": [
+      "GT-12",
+      "GT-25"
+    ],
+    "fishVegetableCurrySoup": [
+      "GT-01",
+      "GT-28"
+    ],
+    "fondue": [
+      "GT-25"
+    ],
+    "fulMedames": [
+      "GT-02",
+      "GT-18",
+      "GT-23",
+      "GT-29"
+    ],
+    "gadoGado": [
+      "GT-19"
+    ],
+    "galinhada": [
+      "GT-11"
+    ],
+    "galinhaZambeziana": [
+      "GT-15"
+    ],
+    "gangPitMockNut": [
+      "GT-03"
+    ],
+    "gegrildeVisBanke": [
+      "GT-11",
+      "GT-14"
+    ],
+    "ghapama": [
+      "GT-04",
+      "GT-11"
+    ],
+    "ghormehSabzi": [
+      "GT-02"
+    ],
+    "gingerBeef": [
+      "GT-16"
+    ],
+    "goulash": [
+      "GT-01",
+      "GT-02"
+    ],
+    "greenLippedMussels": [
+      "GT-02"
+    ],
+    "groenlandseLamsschouder": [
+      "GT-02",
+      "GT-27"
+    ],
+    "gumbo": [
+      "GT-01",
+      "GT-02"
+    ],
+    "hamsiBugulama": [
+      "GT-02",
+      "GT-04",
+      "GT-24"
+    ],
+    "hangi": [
+      "GT-24",
+      "GT-27",
+      "GT-28"
+    ],
+    "harira": [
+      "GT-01",
+      "GT-29"
+    ],
+    "hawawshi": [
+      "GT-04",
+      "GT-07",
+      "GT-16"
+    ],
+    "hyderabadiBiryani": [
+      "GT-11",
+      "GT-24"
+    ],
+    "ibihaza": [
+      "GT-02",
+      "GT-29"
+    ],
+    "ifisashi": [
+      "GT-02",
+      "GT-26"
+    ],
+    "inchicapiDeGallina": [
+      "GT-01",
+      "GT-28"
+    ],
+    "irishStew": [
+      "GT-02",
+      "GT-04",
+      "GT-28"
+    ],
+    "jerkChicken": [
+      "GT-11",
+      "GT-15",
+      "GT-27"
+    ],
+    "jollofRice": [
+      "GT-11",
+      "GT-15"
+    ],
+    "juaneDeGallina": [
+      "GT-11",
+      "GT-22",
+      "GT-24"
+    ],
+    "kabsa": [
+      "GT-02",
+      "GT-11"
+    ],
+    "kangarooStew": [
+      "GT-02",
+      "GT-23"
+    ],
+    "kareKare": [
+      "GT-02",
+      "GT-27"
+    ],
+    "kariZourit": [
+      "GT-02",
+      "GT-03"
+    ],
+    "katogo": [
+      "GT-02",
+      "GT-28",
+      "GT-29"
+    ],
+    "kebabTabouleh": [
+      "GT-14",
+      "GT-17a",
+      "GT-27"
+    ],
+    "kedjenou": [
+      "GT-02",
+      "GT-24",
+      "GT-30"
+    ],
+    "kelaguen": [
+      "GT-23",
+      "GT-27"
+    ],
+    "keshiYena": [
+      "GT-04",
+      "GT-25",
+      "GT-26",
+      "GT-27"
+    ],
+    "khachapuri": [
+      "GT-07",
+      "GT-25"
+    ],
+    "khinkali": [
+      "GT-08"
+    ],
+    "khorkhog": [
+      "GT-02",
+      "GT-24",
+      "GT-27"
+    ],
+    "koahpnoairKoakihr": [
+      "GT-02",
+      "GT-18",
+      "GT-27",
+      "GT-28"
+    ],
+    "kokoda": [
+      "GT-19",
+      "GT-20"
+    ],
+    "koshari": [
+      "GT-11",
+      "GT-12",
+      "GT-29"
+    ],
+    "kottbullar": [
+      "GT-17a",
+      "GT-27"
+    ],
+    "kottuRoti": [
+      "GT-02",
+      "GT-03",
+      "GT-13"
+    ],
+    "kugelis": [
+      "GT-04",
+      "GT-28"
+    ],
+    "lagman": [
+      "GT-02",
+      "GT-12"
+    ],
+    "lahmacun": [
+      "GT-04",
+      "GT-23"
+    ],
+    "liboke": [
+      "GT-22",
+      "GT-24"
+    ],
+    "llapingachos": [
+      "GT-25",
+      "GT-27",
+      "GT-28"
+    ],
+    "lohikeitto": [
+      "GT-01",
+      "GT-28"
+    ],
+    "maafe": [
+      "GT-02"
+    ],
+    "mandi": [
+      "GT-02",
+      "GT-11",
+      "GT-27"
+    ],
+    "manti": [
+      "GT-08"
+    ],
+    "maoriBoilUp": [
+      "GT-01",
+      "GT-24",
+      "GT-28",
+      "GT-32"
+    ],
+    "mapoTofu": [
+      "GT-02"
+    ],
+    "meatPie": [
+      "GT-04",
+      "GT-05",
+      "GT-16"
+    ],
+    "meenMoilee": [
+      "GT-02",
+      "GT-03"
+    ],
+    "menemen": [
+      "GT-23",
+      "GT-27"
+    ],
+    "moambe": [
+      "GT-02",
+      "GT-26"
+    ],
+    "mofongo": [
+      "GT-02",
+      "GT-18",
+      "GT-28"
+    ],
+    "mogatla": [
+      "GT-02",
+      "GT-23",
+      "GT-24",
+      "GT-27",
+      "GT-32"
+    ],
+    "molePoblano": [
+      "GT-02"
+    ],
+    "moqueca": [
+      "GT-02"
+    ],
+    "mulgikapsad": [
+      "GT-02"
+    ],
+    "mumu": [
+      "GT-24",
+      "GT-27",
+      "GT-28"
+    ],
+    "musakhan": [
+      "GT-15",
+      "GT-23",
+      "GT-27"
+    ],
+    "nasiGoreng": [
+      "GT-11",
+      "GT-13"
+    ],
+    "ndole": [
+      "GT-02",
+      "GT-27"
+    ],
+    "nyamaChoma": [
+      "GT-14",
+      "GT-26",
+      "GT-27"
+    ],
+    "okonomiyaki": [
+      "GT-10"
+    ],
+    "oshingali": [
+      "GT-18",
+      "GT-23",
+      "GT-27",
+      "GT-29"
+    ],
+    "pabellonCriollo": [
+      "GT-02",
+      "GT-27",
+      "GT-29"
+    ],
+    "padThai": [
+      "GT-12",
+      "GT-13"
+    ],
+    "paella": [
+      "GT-11"
+    ],
+    "palakPaneer": [
+      "GT-02",
+      "GT-03",
+      "GT-23",
+      "GT-25"
+    ],
+    "pancitBihon": [
+      "GT-12",
+      "GT-13"
+    ],
+    "pascualina": [
+      "GT-04",
+      "GT-05",
+      "GT-25"
+    ],
+    "pastelDeChoclo": [
+      "GT-04",
+      "GT-18"
+    ],
+    "pastilla": [
+      "GT-04",
+      "GT-05",
+      "GT-16"
+    ],
+    "pekingEend": [
+      "GT-15",
+      "GT-16",
+      "GT-23"
+    ],
+    "pelmeni": [
+      "GT-08"
+    ],
+    "pescadoTikinXic": [
+      "GT-04",
+      "GT-24",
+      "GT-27"
+    ],
+    "phoBo": [
+      "GT-01",
+      "GT-12"
+    ],
+    "pierogi": [
+      "GT-08",
+      "GT-25",
+      "GT-28"
+    ],
+    "pilau": [
+      "GT-11"
+    ],
+    "plov": [
+      "GT-02",
+      "GT-11",
+      "GT-24"
+    ],
+    "poissonCru": [
+      "GT-19",
+      "GT-20"
+    ],
+    "poke": [
+      "GT-11",
+      "GT-20"
+    ],
+    "porotosGranados": [
+      "GT-02",
+      "GT-18",
+      "GT-29"
+    ],
+    "pozole": [
+      "GT-01"
+    ],
+    "pupusas": [
+      "GT-07",
+      "GT-25"
+    ],
+    "pyanse": [
+      "GT-07"
+    ],
+    "qabiliPalaw": [
+      "GT-02",
+      "GT-11",
+      "GT-24"
+    ],
+    "rendang": [
+      "GT-02",
+      "GT-03"
+    ],
+    "romazava": [
+      "GT-02",
+      "GT-27"
+    ],
+    "ropaVieja": [
+      "GT-02",
+      "GT-27",
+      "GT-29"
+    ],
+    "rotiKipMasala": [
+      "GT-02",
+      "GT-03",
+      "GT-07",
+      "GT-23",
+      "GT-27"
+    ],
+    "rougailSaucisses": [
+      "GT-02"
+    ],
+    "runderstoofKaasscones": [
+      "GT-02",
+      "GT-04"
+    ],
+    "rybnik": [
+      "GT-04",
+      "GT-05",
+      "GT-07"
+    ],
+    "sadzaNyama": [
+      "GT-02",
+      "GT-26",
+      "GT-27"
+    ],
+    "salmonPerok": [
+      "GT-04",
+      "GT-05",
+      "GT-16"
+    ],
+    "saloonaSamak": [
+      "GT-02",
+      "GT-23"
+    ],
+    "sancochoGallina": [
+      "GT-01",
+      "GT-28"
+    ],
+    "santoBeef": [
+      "GT-15",
+      "GT-27"
+    ],
+    "sapasui": [
+      "GT-12",
+      "GT-13"
+    ],
+    "sarma": [
+      "GT-02",
+      "GT-04",
+      "GT-22",
+      "GT-26"
+    ],
+    "sate-ayam": [
+      "GT-14",
+      "GT-15"
+    ],
+    "sauerbraten": [
+      "GT-02",
+      "GT-27"
+    ],
+    "shakshuka": [
+      "GT-02",
+      "GT-23"
+    ],
+    "shepherdsPie": [
+      "GT-02",
+      "GT-04",
+      "GT-18",
+      "GT-28"
+    ],
+    "shiroWot": [
+      "GT-02",
+      "GT-23",
+      "GT-26",
+      "GT-29"
+    ],
+    "shrimpAndGrits": [
+      "GT-26"
+    ],
+    "shulen": [
+      "GT-01",
+      "GT-12"
+    ],
+    "shuwa": [
+      "GT-02",
+      "GT-22",
+      "GT-27"
+    ],
+    "silpancho": [
+      "GT-15",
+      "GT-16",
+      "GT-27"
+    ],
+    "sinigang": [
+      "GT-01"
+    ],
+    "skoudehkaris": [
+      "GT-02",
+      "GT-11"
+    ],
+    "smorrebrod": [
+      "GT-23"
+    ],
+    "sobaWakame": [
+      "GT-12",
+      "GT-19"
+    ],
+    "sobrebarriga": [
+      "GT-02",
+      "GT-27"
+    ],
+    "southlandCheeseRolls": [
+      "GT-01",
+      "GT-07",
+      "GT-16",
+      "GT-23",
+      "GT-25"
+    ],
+    "spanakopita": [
+      "GT-04",
+      "GT-05",
+      "GT-16",
+      "GT-25"
+    ],
+    "stamppot": [
+      "GT-18",
+      "GT-28"
+    ],
+    "steakAlePie": [
+      "GT-02",
+      "GT-04",
+      "GT-05",
+      "GT-16"
+    ],
+    "strapacky": [
+      "GT-02",
+      "GT-28",
+      "GT-32"
+    ],
+    "suqaar": [
+      "GT-10",
+      "GT-13",
+      "GT-23"
+    ],
+    "sushi": [
+      "GT-11"
+    ],
+    "svickova": [
+      "GT-02",
+      "GT-32"
+    ],
+    "tacachoConCecina": [
+      "GT-15",
+      "GT-18",
+      "GT-27",
+      "GT-28"
+    ],
+    "tacos": [
+      "GT-15",
+      "GT-23"
+    ],
+    "tajine": [
+      "GT-02",
+      "GT-17a",
+      "GT-23"
+    ],
+    "tamales": [
+      "GT-22",
+      "GT-24",
+      "GT-26"
+    ],
+    "tarteFlambee": [
+      "GT-04",
+      "GT-23"
+    ],
+    "tavceGravce": [
+      "GT-02",
+      "GT-04",
+      "GT-29"
+    ],
+    "taveKosi": [
+      "GT-02",
+      "GT-04"
+    ],
+    "telnoye": [
+      "GT-15",
+      "GT-16",
+      "GT-17a"
+    ],
+    "thieboudienne": [
+      "GT-02",
+      "GT-11",
+      "GT-27"
+    ],
+    "tieguo-dun-ji": [
+      "GT-02",
+      "GT-23",
+      "GT-24"
+    ],
+    "tonkatsu": [
+      "GT-16",
+      "GT-27"
+    ],
+    "tourtiere": [
+      "GT-04",
+      "GT-05",
+      "GT-16"
+    ],
+    "ukaeb": [
+      "GT-04",
+      "GT-27"
+    ],
+    "umu": [
+      "GT-04",
+      "GT-15",
+      "GT-22",
+      "GT-24",
+      "GT-27",
+      "GT-28"
+    ],
+    "vigoron": [
+      "GT-15",
+      "GT-16",
+      "GT-27",
+      "GT-28"
+    ],
+    "voriVori": [
+      "GT-01",
+      "GT-25",
+      "GT-32"
+    ],
+    "waakye": [
+      "GT-11",
+      "GT-27",
+      "GT-29"
+    ],
+    "westCoastSeafoodChowder": [
+      "GT-01"
+    ],
+    "wienerSchnitzel": [
+      "GT-15",
+      "GT-16"
+    ],
+    "xiaolongbao": [
+      "GT-08"
+    ]
+  }
+}

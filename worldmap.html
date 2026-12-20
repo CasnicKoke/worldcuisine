@@ -9,6 +9,7 @@
     <title>World Cuisine</title>
 
     <link rel="stylesheet" href="worldmap.css">
+    <link rel="stylesheet" href="wc-explore.css">
 </head>
 
 
@@ -54,33 +55,35 @@
 
 
                 <nav class="atlas-nav" aria-label="Hoofdnavigatie">
-
-                    <a href="#" class="active">
-                        Home
-                    </a>
-
-                    <a href="#world-map">
-                        Wereldkaart
-                    </a>
-
-                    <a href="#receptenDeel">
-                        Recepten
-                    </a>
-
-                    <a href="#about">
-                        Over
-                    </a>
-
+                    <a href="worldmap.html" id="home">Home</a>
+                    <a href="#receptenDeel" data-view="dishes">Gerechten</a>
+                    <a href="#world-map" data-view="map">Wereldkaart</a>
+                    <a href="#receptenDeel" data-view="ingredients">Ingrediënten</a>
                 </nav>
-
-
-                <div class="atlas-search">
-
-                    <input type="search" placeholder="Zoek recepten, landen..." aria-label="Zoek recepten of landen">
-
-                </div>
-
             </header>
+            <section id="wc-controls" class="wc-controls wc-ui" aria-label="Zoeken en verkennen">
+                <div class="search-wrap">
+                    <div class="searchbox">
+                        <label class="wc-sr-only" for="q">Zoek in World Cuisine</label>
+                        <input id="q" type="search" autocomplete="off" placeholder="Wat wil je koken of ontdekken?" aria-controls="suggest" disabled>
+                        <button id="submit" type="button" disabled>Zoek</button>
+                    </div>
+                    <div id="suggest" class="suggest" aria-label="Zoeksuggesties"></div>
+                    <p id="wc-start-hint" class="caption wc-start-hint">Typ een naam van een gerecht, ingrediënt of land, of klik op de regio in de wereldkaart.</p>
+                    <div class="mode wc-hidden" id="wc-mode-controls">
+                        <label for="mode">Nieuw zoekcriterium</label>
+                        <select id="mode">
+                            <option value="must">Vereist (EN)</option>
+                            <option value="pref">Voorkeur</option>
+                            <option value="exclude">Uitsluiten (NIET)</option>
+                            <option value="or">Alternatief (OF bij laatste vereiste)</option>
+                        </select>
+                        <span class="caption">Meerdere exacte termen: scheid ze met komma’s.</span>
+                    </div>
+                    <div id="status" role="status" class="status">Zoekindex wordt geladen…</div>
+                </div>
+                <div id="chips" class="chips"></div>
+            </section>
 
 
 
@@ -280,8 +283,17 @@
 
                     </div>
 
-                </div>
 
+                    <div id="wc-map-controls" class="wc-ui wc-map-controls wc-hidden">
+                        <div id="maphover" class="map-hover" aria-live="polite"></div>
+                        <div class="maplegend">
+                            <span id="mapinfo">Kies een regio op de kaart.</span>
+                            <label class="map-multi"><input type="checkbox" id="multi-region"> Meerdere regio’s selecteren</label>
+                            <select id="region-select" aria-label="Selecteer culinaire regio"><option value="">Selecteer een regio…</option></select>
+                        </div>
+                    </div>
+
+                </div>
             </section>
 
             <!-- Decoratief agrarisch landschap -->
@@ -387,48 +399,10 @@
                     <img src="images/cookbook-watermark.png" alt="">
                 </div>
 
-                <div class="recipes-heading">
-
-                    <div>
-
-                        <p class="recipes-kicker">
-                            Proef de wereld
-                        </p>
-
-
-                        <!--
-                            ID behouden:
-                            JavaScript verandert deze titel.
-                        -->
-
-                        <h2 id="receptTitel" style="display:none;">
-                            Populaire recepten
-                        </h2>
-
-                    </div>
-
-
-                    <a class="all-recipes-link" href="#" style="display:none;">
-                        Alle recepten →
-                    </a>
-
+                <div class="wc-ui" id="wc-content">
+                    <section id="results" aria-live="polite"></section>
+                    <section id="detail" class="panel detail hidden"></section>
                 </div>
-
-
-
-                <!--
-                    ID + class behouden:
-                    recepten.js / worldmap.js gebruiken dit.
-                -->
-
-                <div id="receptenContainer" class="recept-grid" style="display:none;">
-
-                    <p>
-                        Recepten komen hier
-                    </p>
-
-                </div>
-
             </section>
 
             <!-- Decoratieve keukenillustratie -->
@@ -462,6 +436,7 @@
 
     <script src="recepten.js"></script>
     <script src="worldmap.js"></script>
+    <script src="wc-explore.js"></script>
 
 
 </body>

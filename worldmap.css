@@ -1,16 +1,16 @@
 /* ==========================================================================
-   WORLD CUISINE — EXPLORER’S ATLAS
-   Geordende stylesheet — 20 oktober 2026
+    WORLD CUISINE — EXPLORER’S ATLAS
+    Geordende stylesheet — 20 oktober 2026
 
-   - Desktopbeeld en huidige interactie zoveel mogelijk behouden.
-   - Mediaqueries staan bij het bijbehorende onderdeel.
-   - Oude overschreven declaraties en niet-gebruikte prototypes verwijderd.
-   - SVG-wereldkaart of het SVG-element NOOIT schalen met transform.
-   ========================================================================== */
+    - Desktopbeeld en huidige interactie zoveel mogelijk behouden.
+    - Mediaqueries staan bij het bijbehorende onderdeel.
+    - Oude overschreven declaraties en niet-gebruikte prototypes verwijderd.
+    - SVG-wereldkaart of het SVG-element NOOIT schalen met transform.
+    ========================================================================== */
 
 /* ======================================================================
-   01 Basis, reset en ontwerpvariabelen
-   ====================================================================== */
+    01 Basis, reset en ontwerpvariabelen
+    ====================================================================== */
 
 :root {
     --achtergrond: #f3e3cc;
@@ -55,7 +55,7 @@ body {
 }
 
 html,
-body {
+    body {
     width: 100%;
     overflow-x: clip;
 }
@@ -68,12 +68,11 @@ img {
     body {
         padding-top: 0;
     }
-
 }
 
 /* ======================================================================
-   02 Illustraties aan paginaranden
-   ====================================================================== */
+    02 Illustraties aan paginaranden
+    ====================================================================== */
 
 .page-decor {
     position: absolute;
@@ -143,12 +142,11 @@ img {
     .side-accent {
         display: none;
     }
-
 }
 
 /* ======================================================================
-   03 Pagina en perkamentachtergrond
-   ====================================================================== */
+    03 Pagina en perkamentachtergrond
+    ====================================================================== */
 
 .atlas-shell {
     position: relative;
@@ -189,8 +187,8 @@ img {
     position: absolute;
     inset: 0;
     background-image: linear-gradient(
-            rgba(239, 214, 170, 0.16),
-            rgba(220, 184, 128, 0.10)
+        rgba(239, 214, 170, 0.16),
+        rgba(220, 184, 128, 0.10)
         ),
         url("images/parchment-texture.png");
     background-size: auto, 1100px auto;
@@ -213,7 +211,6 @@ img {
     .atlas-shell {
         padding: 0;
     }
-
 }
 
 @media (max-width: 800px) {
@@ -224,12 +221,11 @@ img {
     .atlas-page::before {
         inset: 6px;
     }
-
 }
 
 /* ======================================================================
-   04 Navigatie en zoekveld
-   ====================================================================== */
+    04 Navigatie en zoekveld
+    ====================================================================== */
 
 .atlas-topbar {
     display: grid;
@@ -294,7 +290,7 @@ img {
 }
 
 .atlas-nav a:hover,
-.atlas-nav a.active {
+    .atlas-nav a.active {
     color: var(--terracotta-donker);
 }
 
@@ -325,7 +321,7 @@ img {
 }
 
 .atlas-topbar, .hero-atlas, .featured-region,
-.recipes-showcase, .atlas-footer {
+    .recipes-showcase, .atlas-footer {
     position: relative;
 }
 
@@ -365,7 +361,6 @@ img {
     .site-brand {
         margin-left: clamp(65px, 9vw, 110px);
     }
-
 }
 
 @media (max-width: 800px) {
@@ -387,7 +382,6 @@ img {
     .site-brand {
         margin-left: 75px;
     }
-
 }
 
 @media (max-width: 480px) {
@@ -402,12 +396,11 @@ img {
     .site-brand {
         margin-left: 45px;
     }
-
 }
 
 /* ======================================================================
-   05 Hero en introductietekst
-   ====================================================================== */
+    05 Hero en introductietekst
+    ====================================================================== */
 
 .hero-atlas {
     display: grid;
@@ -420,7 +413,7 @@ img {
     padding-inline: clamp(34px, 6.5vw, 112px);
     isolation: isolate;
     background: radial-gradient(ellipse 50% 70% at 20% 48%,
-            rgba(255, 247, 222, 0.16), transparent 80%);
+        rgba(255, 247, 222, 0.16), transparent 80%);
 }
 
 .hero-copy {
@@ -439,16 +432,16 @@ img {
     left: -105px;
     border-radius: 50%;
     background: radial-gradient(
-            circle,
-            rgba(185, 80, 46, 0.07),
-            transparent 68%
+        circle,
+        rgba(185, 80, 46, 0.07),
+        transparent 68%
         );
     pointer-events: none;
     z-index: -1;
 }
 
 .hero-kicker,
-.hero-copy .hero-kicker {
+    .hero-copy .hero-kicker {
     margin: 0 0 16px;
     font-size: 0.72rem;
     font-weight: 700;
@@ -492,7 +485,7 @@ img {
 }
 
 .hero-button,
-.hero-copy .hero-button {
+    .hero-copy .hero-button {
     display: inline-block;
     margin-top: 26px;
     padding: 12px 21px;
@@ -532,7 +525,6 @@ img {
         grid-template-columns: minmax(290px, 0.62fr) minmax(0, 1.65fr);
         gap: clamp(18px, 2.2vw, 38px);
     }
-
 }
 
 @media (max-width: 1050px) {
@@ -554,7 +546,6 @@ img {
     .hero-copy .hero-intro {
         font-size: 1rem;
     }
-
 }
 
 @media (max-width: 800px) {
@@ -581,7 +572,6 @@ img {
     .hero-copy .hero-intro {
         margin-top: 22px;
     }
-
 }
 
 @media (max-width: 480px) {
@@ -592,16 +582,15 @@ img {
     .hero-copy .hero-intro {
         padding-left: 12px;
     }
-
 }
 
 /* ======================================================================
-   06 Interactieve wereldkaart en cartografie
-   ====================================================================== */
+    06 Interactieve wereldkaart en cartografie
+    ====================================================================== */
 
 .hero-map-stage,
-.map-wrap,
-#world-map {
+    .map-wrap,
+    #world-map {
     position: relative;
     width: 100%;
     min-width: 0;
@@ -611,7 +600,7 @@ img {
 }
 
 .hero-map-stage .wereldkaart,
-.wereldkaart {
+    .wereldkaart {
     width: 100%;
     min-width: 0;
     margin: 0;
@@ -625,7 +614,7 @@ img {
 }
 
 #world-map svg,
-.hero-map-stage #world-map svg {
+    .hero-map-stage #world-map svg {
     display: block;
     position: relative;
     z-index: 1;
@@ -644,10 +633,10 @@ img {
 }
 
 .map-compass,
-.map-dragon,
-.map-ship,
-.map-note,
-.map-route-layer {
+    .map-dragon,
+    .map-ship,
+    .map-note,
+    .map-route-layer {
     pointer-events: none !important;
     user-select: none;
 }
@@ -662,7 +651,6 @@ img {
     mix-blend-mode: multiply;
     z-index: 3;
 }
-
 
 .map-dragon {
     position: absolute;
@@ -741,40 +729,39 @@ img {
 }
 
 #world-map,
-#world-map svg {
+    #world-map svg {
     transform: none !important;
 }
 
-
-
 /* Wereldkaartdecoraties: tablets en telefoons */
+
 @media (max-width: 1200px) {
-  .hero-map-stage {
-    width: 100%;
-  }
+    .hero-map-stage {
+        width: 100%;
+    }
 
-  .map-compass {
-    width: 18%;
-    height: auto;
-    opacity: 0.15;
-  }
+    .map-compass {
+        width: 18%;
+        height: auto;
+        opacity: 0.15;
+    }
 
-  .map-dragon {
-    width: 10%;
-    height: auto;
-    opacity: 0.30;
-  }
+    .map-dragon {
+        width: 10%;
+        height: auto;
+        opacity: 0.30;
+    }
 
-  .map-ship {
-    width: 10%;
-    height: auto;
-    opacity: 0.31;
-  }
+    .map-ship {
+        width: 10%;
+        height: auto;
+        opacity: 0.31;
+    }
 }
 
 /* ======================================================================
-   08 Culinaire regio en perkamentranden
-   ====================================================================== */
+    08 Culinaire regio en perkamentranden
+    ====================================================================== */
 
 .featured-region {
     display: grid;
@@ -878,7 +865,7 @@ img {
 }
 
 .paper-edge,
-.paper-surface {
+    .paper-surface {
     position: absolute !important;
 }
 
@@ -937,8 +924,8 @@ img {
     bottom: -12px;
     padding: 7px 13px 6px;
     background: linear-gradient(
-            rgba(236, 211, 164, 0.96),
-            rgba(220, 188, 133, 0.96)
+        rgba(236, 211, 164, 0.96),
+        rgba(220, 188, 133, 0.96)
         );
     border: 1px solid
         rgba(92, 58, 32, 0.30);
@@ -1060,7 +1047,7 @@ img {
 }
 
 .ingredienten-tags,
-.regio-info .ingredienten-tags {
+    .regio-info .ingredienten-tags {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
@@ -1068,7 +1055,7 @@ img {
 }
 
 .ingredienten-tags span,
-.regio-info .ingredienten-tags span {
+    .regio-info .ingredienten-tags span {
     display: inline-flex;
     align-items: center;
     padding: 6px 10px;
@@ -1081,7 +1068,7 @@ img {
 }
 
 .region-detail,
-.region-ingredients-visual {
+    .region-ingredients-visual {
     display: none;
 }
 
@@ -1296,8 +1283,8 @@ img {
 }
 
 .featured-region:not(.has-region) .region-intro-art,
-.featured-region:not(.has-region) .region-intro-visual,
-.featured-region:not(.has-region) .region-intro-copy {
+    .featured-region:not(.has-region) .region-intro-visual,
+    .featured-region:not(.has-region) .region-intro-copy {
     position: relative;
     z-index: 1;
 }
@@ -1352,7 +1339,6 @@ img {
         width: 135px;
         opacity: .13;
     }
-
 }
 
 @media (max-width: 1050px) {
@@ -1366,16 +1352,16 @@ img {
     }
 
     .regio-info h2,
-    .regio-info .region-kicker,
-    .regio-beschrijving,
-    .ingredienten-blok,
-    .regio-info > p:first-of-type,
-    .regio-info > p:last-of-type:not(:first-of-type) {
+        .regio-info .region-kicker,
+        .regio-beschrijving,
+        .ingredienten-blok,
+        .regio-info > p:first-of-type,
+        .regio-info > p:last-of-type:not(:first-of-type) {
         grid-column: 1;
     }
 
     .ingredienten-blok,
-    .regio-info > p:last-of-type:not(:first-of-type) {
+        .regio-info > p:last-of-type:not(:first-of-type) {
         padding-left: 0;
         padding-top: 18px;
         border-left: none;
@@ -1399,7 +1385,6 @@ img {
         border-top: 1px solid rgba(112,88,71,.2);
         padding: 14px 0 0;
     }
-
 }
 
 @media (max-width: 900px) {
@@ -1415,7 +1400,6 @@ img {
     .featured-region:not(.has-region) .region-intro-decor-buffalo {
         display: none;
     }
-
 }
 
 @media (max-width: 800px) {
@@ -1435,16 +1419,16 @@ img {
     }
 
     .regio-info h2,
-    .regio-info .region-kicker,
-    .regio-beschrijving,
-    .ingredienten-blok,
-    .regio-info > p:first-of-type,
-    .regio-info > p:last-of-type:not(:first-of-type) {
+        .regio-info .region-kicker,
+        .regio-beschrijving,
+        .ingredienten-blok,
+        .regio-info > p:first-of-type,
+        .regio-info > p:last-of-type:not(:first-of-type) {
         grid-column: 1;
     }
 
     .ingredienten-blok,
-    .regio-info > p:last-of-type:not(:first-of-type) {
+        .regio-info > p:last-of-type:not(:first-of-type) {
         padding-left: 0;
         padding-top: 20px;
         border-left: none;
@@ -1482,7 +1466,6 @@ img {
         width: 100%;
         margin: 0 auto;
     }
-
 }
 
 @media (max-width: 480px) {
@@ -1491,18 +1474,17 @@ img {
     }
 
     .regio-info p,
-    .regio-beschrijving p {
+        .regio-beschrijving p {
         font-size: 0.95rem;
     }
-
 }
 
 /* ======================================================================
-   09 Recepten en kookschrift
-   ====================================================================== */
+    09 Recepten en kookschrift
+    ====================================================================== */
 
 .recipes-showcase,
-#receptenDeel {
+    #receptenDeel {
     width: auto;
     margin: 0 24px 50px;
     padding: 30px 14px 8px;
@@ -1677,7 +1659,7 @@ img {
 }
 
 #receptenDeel .recept-card:hover,
-#receptenDeel .recept-card:focus-visible {
+    #receptenDeel .recept-card:focus-visible {
     transform: translateY(-5px);
     box-shadow: 0 16px 28px rgba(67,39,22,.22);
 }
@@ -1778,12 +1760,11 @@ img {
     #receptenDeel .recept-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
 }
 
 @media (max-width: 800px) {
     .recipes-showcase,
-    #receptenDeel {
+        #receptenDeel {
         margin: 0 12px 38px;
         padding: 28px 10px 0;
     }
@@ -1802,7 +1783,6 @@ img {
     .recept-card > img {
         height: 230px;
     }
-
 }
 
 @media (max-width: 650px) {
@@ -1817,7 +1797,6 @@ img {
     #receptenDeel .recept-card-content h3 {
         font-size: 1.4rem;
     }
-
 }
 
 @media (max-width: 480px) {
@@ -1840,12 +1819,11 @@ img {
     .recept-card-content h3 {
         font-size: 1.25rem;
     }
-
 }
 
 /* ======================================================================
-   11 Footer
-   ====================================================================== */
+    11 Footer
+    ====================================================================== */
 
 .atlas-footer {
     margin: 0 24px;
@@ -1871,12 +1849,11 @@ img {
     .recipes-showcase, #receptenDeel, .atlas-footer {
         margin-inline: 12px;
     }
-
 }
 
 /* ======================================================================
-   07 Agrarische landschapsillustratie
-   ====================================================================== */
+    07 Agrarische landschapsillustratie
+    ====================================================================== */
 
 .landscape-divider {
     position: relative;
@@ -1908,7 +1885,6 @@ img {
     .landscape-divider {
         display: none !important;
     }
-
 }
 
 @media (max-width: 800px) {
@@ -1923,12 +1899,11 @@ img {
         max-height: 72px;
         opacity: 0.45;
     }
-
 }
 
 /* ======================================================================
-   10 Keukendivider
-   ====================================================================== */
+    10 Keukendivider
+    ====================================================================== */
 
 .kitchen-divider {
     position: relative;
@@ -1953,4 +1928,3 @@ img {
     opacity: 0.48;
     pointer-events: none;
 }
-

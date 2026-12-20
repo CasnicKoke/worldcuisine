@@ -1,0 +1,1418 @@
+/* World Cuisine — functional search/exploration additions.
+    Existing worldmap.css and recept-detail.css remain the visual source of truth. */
+
+.wc-hidden,.wc-ui .hidden {
+    display: none!important;
+}
+
+.wc-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.wc-ui {
+    --wc-ink: var(--tekst,#3a2419);
+    --wc-muted: var(--tekst-zacht,#705847);
+    --wc-line: var(--rand,#dfc5a4);
+    --wc-paper: var(--papier,#fff8ed);
+    --wc-olive: #52623d;
+    color: var(--wc-ink);
+}
+
+.wc-controls {
+    position: relative;
+    z-index: 12;
+    padding: 18px clamp(22px,6vw,105px) 5px;
+}
+
+.wc-ui button,.wc-ui select,.wc-ui input {
+    font: inherit;
+    color: inherit;
+}
+
+.wc-ui button {
+    cursor: pointer;
+    background: rgba(255,248,237,.85);
+    border: 1px solid var(--wc-line);
+    border-radius: 6px;
+    padding: 8px 11px;
+    text-align: left;
+}
+
+.wc-ui button:hover {
+    background: #ead3ad;
+}
+
+.wc-ui button:focus-visible,.wc-ui input:focus-visible,.wc-ui select:focus-visible,.wc-ingredient-link:focus-visible,.wc-recipe-tag:focus-visible {
+    outline: 2px solid #52623d;
+    outline-offset: 3px;
+}
+
+.wc-ui button:disabled,.wc-ui input:disabled {
+    opacity: .55;
+    cursor: default;
+}
+
+.wc-controls .search-wrap {
+    position: relative;
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+.wc-controls .searchbox {
+    display: flex;
+    gap: 8px;
+    align-items: stretch;
+}
+
+.wc-controls .searchbox input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    padding: 14px 19px;
+    font-family: Georgia,serif;
+    font-size: 1.16rem;
+    background: rgba(247,226,188,.64);
+    border: 1px solid #b99a69;
+    border-radius: 999px;
+}
+
+.wc-controls .searchbox input::placeholder {
+    color: #8e7656;
+    opacity: 1;
+}
+
+.wc-controls .searchbox input:focus {
+    background: rgba(255,244,218,.82);
+}
+
+.wc-ui .wc-start-hint {
+    margin: 9px 0 3px;
+    text-align: center;
+}
+
+.wc-controls .searchbox button {
+    background: var(--terracotta-donker,#8e351f);
+    color: #fff8ed;
+    border: 0;
+    border-radius: 999px;
+    padding: 10px 24px;
+    font-weight: 600;
+}
+
+.wc-ui .suggest {
+    position: absolute;
+    top: 54px;
+    left: 0;
+    right: 0;
+    z-index: 30;
+    background: #fff9ed;
+    border: 1px solid var(--wc-line);
+    max-height: 430px;
+    overflow: auto;
+    box-shadow: 0 12px 30px #4c2b2440;
+    border-radius: 10px;
+}
+
+.wc-ui .suggest:empty {
+    display: none;
+}
+
+.wc-ui .suggest h4 {
+    margin: 8px 13px 0;
+    font: 700 .72rem/1.4 Arial,sans-serif;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--wc-muted);
+}
+
+.wc-ui .suggest button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border: 0;
+    border-bottom: 1px solid #efdfc5;
+    border-radius: 0;
+    background: #fff9ed;
+    padding: 10px 13px;
+    gap: 12px;
+}
+
+.wc-ui .suggest button:hover,.wc-ui .suggest button:focus {
+    background: #ead7b7;
+}
+
+.wc-ui .suggest small {
+    color: var(--wc-muted);
+    font: .8rem/1.4 Arial,sans-serif;
+    text-align: right;
+}
+
+.wc-ui .country-suggestion span {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.wc-ui .country-suggestion small {
+    display: block;
+    text-align: left;
+}
+
+.wc-ui .caption,.wc-ui .subtle {
+    font: .8rem/1.4 Arial,sans-serif;
+    color: var(--wc-muted);
+}
+
+.wc-ui .mode {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    align-items: center;
+    margin: 10px 0;
+    font: .82rem Arial,sans-serif;
+    color: var(--wc-muted);
+}
+
+.wc-ui select {
+    padding: 7px 8px;
+    border: 1px solid var(--wc-line);
+    border-radius: 6px;
+    background: #fff9ed;
+}
+
+.wc-ui .status {
+    font: .83rem/1.4 Arial,sans-serif;
+    color: #943d29;
+    margin: 7px 0;
+}
+
+.wc-ui .status:empty {
+    display: none;
+}
+
+.wc-ui .chips {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 12px 0;
+}
+
+.wc-ui .chips:empty {
+    display: none;
+}
+
+.wc-ui .chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid #9fa984;
+    background: #dde6d2;
+    color: #435333;
+    border-radius: 99px;
+    padding: 5px 9px;
+    font: .84rem Arial,sans-serif;
+}
+
+.wc-ui .chip.exclude {
+    background: #f4d7d1;
+    color: #87382c;
+    border-color: #dcaaa3;
+}
+
+.wc-ui .chip.pref {
+    background: #f5e4ad;
+    color: #70572a;
+    border-color: #d3b678;
+}
+
+.wc-ui .chip button {
+    border: 0;
+    background: none;
+    padding: 0 3px;
+    font-size: 1.16rem;
+}
+
+.wc-ui .country-notice {
+    flex-basis: 100%;
+    font: .82rem/1.4 Arial,sans-serif;
+    color: var(--wc-muted);
+}
+
+.wc-ui .views {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 12px 0 3px;
+}
+
+.wc-ui .views button.active,.wc-ui .density button.active {
+    background: var(--wc-olive);
+    color: #fff8ed;
+    border-color: var(--wc-olive);
+}
+
+.wc-map-controls {
+    margin: 8px 0 0;
+    padding: 0;
+    width: 100%;
+    min-width: 0;
+    position: relative;
+    z-index: 6;
+}
+
+.wc-ui .map-hover {
+    font-weight: bold;
+    min-height: 1.4em;
+}
+
+.wc-ui .maplegend {
+    display: flex;
+    gap: 8px 14px;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    color: var(--wc-muted);
+    font: .84rem/1.5 Arial,sans-serif;
+}
+
+.wc-map-controls #mapinfo {
+    flex: 1 1 14rem;
+    min-width: 0;
+}
+
+.wc-map-controls #region-select {
+    appearance: none;
+    -webkit-appearance: none;
+    border: 1px solid rgba(112, 73, 42, .32);
+    background-color: rgba(247, 226, 188, .62);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23705847' stroke-width='1.5'/%3E%3C/svg%3E");
+    background-position: right 9px center;
+    background-repeat: no-repeat;
+    background-size: 10px 7px;
+    width: 12rem;
+    max-width: 100%;
+    padding: 6px 25px 6px 9px;
+    border-radius: 4px;
+}
+
+.wc-ui .map-multi {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.wc-ui .map-multi input {
+    accent-color: var(--wc-olive);
+}
+
+#world-map [data-reg] {
+    transition: fill .15s,filter .15s,stroke .15s;
+}
+
+#world-map [data-reg].dim {
+    fill: #dfcdae!important;
+    stroke: #bfaa86!important;
+    stroke-width: .4;
+    filter: none;
+}
+
+#world-map [data-reg].hit {
+    filter: saturate(1.35);
+    stroke: #74532e!important;
+    stroke-width: .6;
+}
+
+#world-map [data-reg].selected {
+    filter: saturate(1.55) brightness(1.10);
+    stroke: #49321b!important;
+    stroke-width: 1.15;
+}
+
+#world-map [data-reg].hover-region {
+    filter: saturate(1.6) brightness(1.26);
+    stroke: #49321b!important;
+    stroke-width: 1.4;
+}
+
+#world-map [data-reg].dim.hover-region {
+    fill: #ead2a0!important;
+    stroke: #86603d!important;
+    filter: none;
+    stroke-width: 1.2;
+}
+
+#world-map [data-reg]:focus-visible {
+    stroke: #49321b!important;
+    stroke-width: 2;
+}
+
+.wc-ui .split {
+    display: grid;
+    grid-template-columns: minmax(155px,205px) minmax(0,1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.wc-ui .facet,.wc-ui .panel {
+    border: 1px solid var(--wc-line);
+    border-radius: 9px;
+    background: rgba(255,248,237,.70);
+    padding: 16px;
+}
+
+.wc-ui .facet h3 {
+    margin: 0 0 12px;
+    font-size: 1.08rem;
+}
+
+.wc-ui .facet details {
+    border-top: 1px solid var(--wc-line);
+    padding: 9px 0;
+}
+
+.wc-ui .facet summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.wc-ui .facet button {
+    font: .83rem/1.42 Arial,sans-serif;
+    background: transparent;
+    border: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 6px 3px;
+    gap: 8px;
+}
+
+.wc-ui .facet button:hover {
+    background: #efdcbb;
+}
+
+.wc-ui .facet .facet-more {
+    font: .82rem Arial,sans-serif;
+    border: 0;
+    color: var(--wc-muted);
+}
+
+.wc-ui .headrow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.wc-ui .headrow h2 {
+    margin: 0 0 8px;
+    font-size: clamp(1.3rem,2.4vw,2rem);
+    font-weight: normal;
+}
+
+.wc-ui .density {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+    font: .81rem Arial,sans-serif;
+    color: var(--wc-muted);
+    margin: 7px 0 14px;
+}
+
+.wc-ui .density button {
+    padding: 5px 9px;
+}
+
+#receptenDeel .wc-ui .cards {
+    display: grid;
+    grid-template-columns: repeat(var(--card-cols,4),minmax(0,1fr));
+    gap: clamp(12px,1.3vw,20px);
+}
+
+#receptenDeel .wc-ui .cards.list {
+    grid-template-columns: 1fr;
+}
+
+#receptenDeel .wc-ui .cards.list .recept-card {
+    display: grid;
+    grid-template-columns: 190px minmax(0,1fr);
+}
+
+#receptenDeel .wc-ui .cards.list .recept-card-photo {
+    aspect-ratio: auto;
+    min-height: 110px;
+    margin: 7px;
+}
+
+#receptenDeel .wc-ui .cards.list .recept-card-photo img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.wc-ui .evidence {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding-top: 7px;
+}
+
+.wc-ui .tag {
+    font: .68rem/1.4 Arial,sans-serif;
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    border-radius: 4px;
+    padding: 3px 5px;
+    background: #dee7d4;
+    color: #405333;
+}
+
+.wc-ui .tag.no {
+    background: #eee3d2;
+    color: #78624a;
+}
+
+.wc-ui .tag.exclude {
+    background: #f3d9d4;
+    color: #87382c;
+}
+
+.wc-ui .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.wc-ui .tags button {
+    font: .83rem Arial,sans-serif;
+    padding: 6px 8px;
+}
+
+.wc-ui .item-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(180px,1fr));
+    gap: 7px;
+}
+
+.wc-ui .item-list button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+}
+
+.wc-ui .detail h1 {
+    font: normal clamp(1.7rem,3vw,2.5rem) Georgia,serif;
+    margin: 14px 0 6px;
+}
+
+.wc-ui .detail h2 {
+    font: normal 1.4rem Georgia,serif;
+    margin: 24px 0 10px;
+}
+
+.wc-ui .empty {
+    padding: 24px;
+    text-align: center;
+}
+
+.wc-ui .link,.wc-ingredient-link {
+    color: #465a35;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: #879770;
+}
+
+.wc-ingredient-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 3px;
+    font-size: .87em;
+}
+
+.wc-recipe-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+}
+
+.wc-recipe-tag {
+    font: .8rem Arial,sans-serif;
+    color: #465a35;
+    border: 1px solid #bdba9d;
+    border-radius: 999px;
+    padding: 5px 9px;
+    text-decoration: none;
+}
+
+.wc-recipe-nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+@media(min-width:1051px) {
+    .atlas-topbar {
+        grid-template-columns: auto 1fr;
+    }
+
+    .atlas-nav {
+        gap: clamp(16px,2.5vw,36px);
+    }
+}
+
+@media(max-width:1050px) {
+    #receptenDeel .wc-ui .cards:not(.list) {
+        grid-template-columns: repeat(min(var(--card-cols,4),3),minmax(0,1fr));
+    }
+}
+
+@media(max-width:800px) {
+    .wc-controls {
+        padding: 10px 15px;
+    }
+
+    .wc-controls .searchbox input {
+        font-size: 1rem;
+    }
+
+    .wc-controls .searchbox button {
+        padding: 8px 14px;
+    }
+
+    .wc-ui .split {
+        grid-template-columns: 1fr;
+    }
+
+    .wc-ui .facet {
+        display: grid;
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 10px;
+    }
+
+    .wc-ui .facet h3 {
+        grid-column: 1/-1;
+    }
+
+    #receptenDeel .wc-ui .cards:not(.list) {
+        grid-template-columns: repeat(min(var(--card-cols,4),2),minmax(0,1fr));
+    }
+
+    #receptenDeel .wc-ui .cards.list .recept-card {
+        grid-template-columns: 110px minmax(0,1fr);
+    }
+
+    /* De hoofdnavigatie is ook op mobiel nodig om zoekweergaven te wisselen. */
+    .atlas-topbar {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .atlas-nav {
+        display: flex;
+        grid-column: 1 / -1;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 14px;
+        min-width: 0;
+    }
+
+    .atlas-nav a {
+        white-space: nowrap;
+    }
+
+    .wc-ui .recept-card-content {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+}
+
+/* Op telefoons is één kaart breed genoeg voor leesbare lange gerechtnamen.
+   Bewaar de gekozen desktopdichtheid; alleen de zichtbare kolommen veranderen. */
+.wc-ui .density-options .density-mobile-cards {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    #receptenDeel .wc-ui .cards:not(.list) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .wc-ui .density-options button:not(.density-mobile-cards):not([data-layout="list"]) {
+        display: none;
+    }
+
+    .wc-ui .density-options .density-mobile-cards {
+        display: inline-block;
+    }
+
+    .wc-search-active .density-compact .density-options .density-mobile-cards {
+        border-left: 0;
+    }
+}
+
+.wc-ui .scope {
+    background: #eee0be;
+    border: 1px solid var(--wc-line);
+    border-radius: 8px;
+    padding: 12px;
+    margin: 12px 0;
+}
+
+.wc-ui .scope p {
+    margin: 6px 0;
+}
+
+/* De intro en de regiobanner krijgen dezelfde compacte basishoogte.
+   Langere regiobeschrijvingen kunnen de banner nog laten meegroeien. */
+@media (min-width: 1051px) {
+    .featured-region:not(.has-region),
+    .featured-region.has-region {
+        min-height: clamp(270px, calc(56px + 17vw), 360px);
+        padding-top: 28px;
+        padding-bottom: 28px;
+    }
+
+    .featured-region:not(.has-region) .region-intro-art img {
+        width: auto;
+        max-width: 100%;
+        max-height: clamp(214px, 17vw, 304px);
+        margin-inline: auto;
+        object-fit: contain;
+    }
+
+    .featured-region:not(.has-region) .region-intro {
+        gap: clamp(26px, 4vw, 64px);
+    }
+
+    .featured-region:not(.has-region) .region-intro-copy h2 {
+        font-size: clamp(2.05rem, 2.85vw, 3rem);
+        margin-bottom: 10px;
+    }
+
+    .featured-region:not(.has-region) .region-intro-copy .intro-instruction {
+        margin-top: 12px !important;
+        padding-top: 9px;
+    }
+}
+
+/* Zoekresultaten — bediening in de visuele stijl van de atlas. */
+.wc-search-active .mode select {
+    appearance: none;
+    -webkit-appearance: none;
+    border: 1px solid rgba(112, 73, 42, .32);
+    background-color: rgba(247, 226, 188, .62);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23705847' stroke-width='1.5'/%3E%3C/svg%3E");
+    background-position: right 9px center;
+    background-repeat: no-repeat;
+    background-size: 10px 7px;
+    max-width: 100%;
+    padding: 6px 25px 6px 9px;
+    border-radius: 4px;
+}
+
+.wc-search-active .chip {
+    background: rgba(82, 98, 61, .10);
+    border-color: rgba(82, 98, 61, .40);
+}
+
+.wc-search-active .chip.exclude {
+    background: rgba(153, 57, 42, .10);
+    border-color: rgba(153, 57, 42, .40);
+}
+
+.wc-search-active .chip.pref {
+    background: rgba(173, 119, 46, .10);
+    border-color: rgba(173, 119, 46, .40);
+}
+
+.wc-search-active #reset {
+    padding: 5px 3px;
+    border: 0;
+    background: transparent;
+    color: var(--terracotta-donker);
+    font-size: .84rem;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.wc-search-active #reset:hover {
+    color: var(--wc-ink);
+}
+
+.wc-search-active #views {
+    justify-content: flex-start;
+    gap: 20px;
+    max-width: 920px;
+    margin: 4px auto 0;
+    border-bottom: 1px solid rgba(112, 73, 42, .24);
+}
+
+.wc-search-active #views button {
+    background: none;
+    padding: 9px 0 8px;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    color: var(--wc-muted);
+    font-weight: 600;
+}
+
+.wc-search-active #views button:hover,
+.wc-search-active #views button.active {
+    background: transparent;
+    color: var(--terracotta-donker);
+    border-bottom-color: var(--terracotta-donker);
+}
+
+.wc-search-active .facet {
+    background: rgba(247, 226, 188, .58);
+    border: 1px solid rgba(112, 73, 42, .22);
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.wc-search-active .facet h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 600;
+    margin: 0 0 12px;
+}
+
+.wc-search-active .facet details {
+    border-top: 1px solid rgba(112, 73, 42, .20);
+    margin: 0;
+    padding: 10px 0;
+    background: transparent;
+    border-radius: 0;
+}
+
+.wc-search-active .facet summary {
+    color: var(--wc-ink);
+    font-size: .91rem;
+    overflow-wrap: anywhere;
+}
+
+.wc-search-active .facet button {
+    align-items: baseline;
+    padding: 5px 0 5px 14px;
+    border-radius: 2px;
+    text-align: left;
+}
+
+.wc-search-active .facet button small {
+    flex-shrink: 0;
+    font-variant-numeric: tabular-nums;
+    color: var(--wc-muted);
+}
+
+.wc-search-active .facet .facet-more {
+    padding: 5px 0 0 14px;
+    border: 0;
+}
+
+.wc-search-active .facet .facet-more button {
+    padding-left: 0;
+}
+
+.wc-search-active .result-head {
+    align-items: baseline;
+    gap: 12px 20px;
+    margin: 0 0 18px;
+    padding: 0 0 10px;
+    border-bottom: 1px solid rgba(112, 73, 42, .22);
+}
+
+.wc-search-active .result-head h2 {
+    margin: 0;
+    color: var(--tekst);
+    font: 600 clamp(1.5rem, 2.4vw, 2.25rem)/1.15 Georgia, "Times New Roman", serif;
+    letter-spacing: -.025em;
+}
+
+.wc-ui .density-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.wc-search-active .density-compact {
+    margin: 0;
+    gap: 9px;
+    align-items: center;
+}
+
+.wc-search-active .density-compact .density-options {
+    flex-wrap: nowrap;
+    gap: 0;
+    border: 1px solid rgba(112, 73, 42, .32);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.wc-search-active .density-compact button {
+    background: transparent;
+    color: var(--wc-muted);
+    border: 0;
+    border-radius: 0;
+    padding: 6px 10px;
+    min-width: 30px;
+    text-align: center;
+}
+
+.wc-search-active .density-compact button + button {
+    border-left: 1px solid rgba(112, 73, 42, .25);
+}
+
+.wc-search-active .density-compact button.active {
+    color: #435333;
+    background: rgba(82, 98, 61, .16);
+    font-weight: 700;
+}
+
+.wc-search-active .density-compact button:hover {
+    background: rgba(82, 98, 61, .10);
+}
+
+.wc-search-active .density-compact button:focus-visible {
+    outline-offset: -2px;
+}
+
+.wc-search-active .tag {
+    background: rgba(82, 98, 61, .10);
+}
+
+.wc-search-active .tag.no {
+    background: rgba(112, 88, 71, .08);
+}
+
+.wc-search-active .tag.exclude {
+    background: rgba(153, 57, 42, .12);
+}
+
+/* Exact dezelfde linker rand en kolommen als het receptenoverzicht. */
+@media (min-width: 801px) {
+    #wc-controls.wc-dish-results {
+        display: grid;
+        grid-template-columns: 205px minmax(0, 1fr);
+        column-gap: 20px;
+        padding-inline: calc(clamp(28px, 5vw, 86px) + 14px);
+    }
+
+    #wc-controls.wc-dish-results > * {
+        grid-column: 2;
+        min-width: 0;
+    }
+
+    #wc-controls.wc-dish-results .search-wrap,
+    #wc-controls.wc-dish-results #views {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    #wc-content.wc-dish-results .split {
+        grid-template-columns: 205px minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    .wc-search-active .facet {
+        display: block;
+    }
+
+    .wc-search-active #views {
+        gap: 16px;
+    }
+
+    .wc-search-active .result-head {
+        margin-top: 4px;
+    }
+}
+
+/* Ontologienavigatie: expliciet naar ouders, of specificeer met kinderen.
+   Dezelfde perkamentachtergrond en uitlijning als de gewone filters. */
+.wc-search-active .ontology-nav {
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid rgba(112, 73, 42, .30);
+}
+
+.wc-search-active .ontology-branch + .ontology-branch {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(112, 73, 42, .20);
+}
+
+.wc-search-active .ontology-label {
+    margin: 7px 0 3px;
+    color: var(--wc-muted);
+    font-size: .75rem;
+    line-height: 1.4;
+}
+
+.wc-search-active .ontology-current {
+    margin: 6px 0;
+    padding: 6px 0;
+    font-weight: 700;
+    font-size: .91rem;
+    line-height: 1.3;
+    border-top: 1px solid rgba(112, 73, 42, .18);
+    border-bottom: 1px solid rgba(112, 73, 42, .18);
+    overflow-wrap: anywhere;
+}
+
+.wc-search-active .facet .ontology-parent {
+    display: grid;
+    grid-template-columns: 12px minmax(0, 1fr);
+    gap: 5px;
+    padding: 5px 0;
+    color: var(--terracotta-donker);
+    align-items: baseline;
+    overflow-wrap: anywhere;
+}
+
+.wc-search-active .facet .refinement-option:disabled {
+    opacity: .48;
+    cursor: default;
+    background: transparent;
+}
+
+.wc-search-active .facet .refinement-option {
+    display: grid;
+    grid-template-columns: 12px minmax(0, 1fr) auto;
+    gap: 5px;
+    padding-left: 0;
+    align-items: baseline;
+}
+
+.wc-search-active .refinement-option[aria-pressed="true"] {
+    color: #435333;
+    font-weight: 600;
+}
+
+.wc-search-active .ontology-help {
+    margin-top: 0;
+    font-size: .70rem;
+}
+
+.wc-search-active .refinement-arrow {
+    color: var(--terracotta-donker);
+    font-size: .95rem;
+    line-height: 1;
+}
+
+.wc-search-active .refinement-selected {
+    color: var(--wc-olive);
+    font-weight: 700;
+}
+
+.wc-search-active .facet button.ontology-reset {
+    padding: 6px 0;
+    margin: 6px 0;
+    border-radius: 0;
+    border-top: 1px solid rgba(112, 73, 42, .18);
+    border-bottom: 1px solid rgba(112, 73, 42, .18);
+    color: var(--terracotta-donker);
+    font-size: .91rem;
+    font-weight: 700;
+}
+
+/* Meervoudige selectie in regio en gerechtsoort: zelfde vinkje als de ontologie. */
+.wc-search-active .facet .multi-facet-option[aria-pressed="true"] {
+    color: #435333;
+    font-weight: 600;
+}
+
+.wc-search-active .facet .facet-selected {
+    color: var(--wc-olive);
+    font-weight: 700;
+}
+
+/* Eerdere hiërarchieniveaus blijven beschikbaar, maar zijn niet opengeklapt. */
+.wc-search-active .facet .ontology-alternatives {
+    margin-top: 9px;
+    padding: 8px 0 0;
+    border-top: 1px solid rgba(112, 73, 42, .20);
+}
+
+.wc-search-active .facet .ontology-alternatives summary {
+    color: var(--wc-muted);
+    font-size: .79rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+/* OF blijft een herkenbare groep, met een afzonderlijk verwijderbare chip
+   per alternatief. Lange selecties kunnen op meerdere regels afbreken. */
+.wc-ui .chip-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    max-width: 100%;
+    min-width: 0;
+    padding: 3px;
+    border: 1px solid rgba(82, 98, 61, .30);
+    border-radius: 6px;
+}
+
+.wc-ui .chip-operator {
+    color: var(--wc-muted);
+    font-size: .69rem;
+    font-weight: 700;
+    padding: 0 2px;
+}
+
+.wc-ui .chip {
+    max-width: 100%;
+    min-width: 0;
+}
+
+.wc-ui .chip-label {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.wc-ui .chip button {
+    flex-shrink: 0;
+}
+
+.wc-search-active .facet .multi-facet-option {
+    display: grid;
+    grid-template-columns: 12px minmax(0, 1fr) auto;
+    gap: 5px;
+    padding-left: 0;
+    align-items: baseline;
+}
+
+.wc-search-active .facet .facet-option-label {
+    hyphens: auto;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+/* Maak de keuze voor de receptweergave beter vindbaar. */
+.wc-ui .density > span {
+    font-weight: 700;
+}
+
+/* Ingrediëntfiche: dezelfde kolommen en typografie als de gerechtenpagina. */
+.wc-ui #detail.ingredient-detail-mode {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+}
+
+.wc-ui .ingredient-content {
+    min-width: 0;
+}
+
+.wc-search-active .ingredient-page-nav .ingredient-child {
+    color: var(--wc-ink);
+}
+
+.wc-ui .ingredient-hero {
+    margin-bottom: 32px;
+}
+
+.wc-ui .ingredient-hero.has-photo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(200px, 30%);
+    align-items: start;
+    gap: clamp(20px, 3vw, 48px);
+    max-width: 1180px;
+}
+
+.wc-ui .ingredient-copy h1 {
+    margin: 0 0 20px;
+    color: var(--tekst);
+    font: 600 clamp(2rem, 3vw, 3rem)/1.12 Georgia, "Times New Roman", serif;
+    letter-spacing: -.025em;
+    overflow-wrap: anywhere;
+}
+
+.wc-ui .ingredient-copy h1::after {
+    content: "";
+    display: block;
+    width: 58px;
+    height: 2px;
+    margin-top: 12px;
+    background: var(--terracotta-donker);
+}
+
+.wc-ui .ingredient-copy .ingredient-description {
+    max-width: 68ch;
+    margin: 0 0 20px;
+    color: var(--tekst);
+    font: 1.06rem/1.65 Georgia, "Times New Roman", serif;
+}
+
+.wc-ui .ingredient-copy h2,
+.wc-ui .ingredient-regions h2 {
+    margin: 18px 0 8px;
+    color: var(--tekst);
+    font: 600 1.25rem/1.3 Georgia, "Times New Roman", serif;
+}
+
+/* Interactieve relaties: compacte navigatieknoppen, geen klassieke tekstlinks. */
+.wc-ui .ingredient-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+    max-width: 760px;
+}
+
+.wc-ui .ingredient-links button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+    border: 1px solid rgba(67, 83, 51, .28);
+    border-radius: 6px;
+    background: rgba(82, 98, 61, .09);
+    color: #435333;
+    padding: 6px 10px;
+    font-size: .88rem;
+    line-height: 1.35;
+    font-weight: 500;
+    text-align: left;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: background-color .15s, border-color .15s;
+}
+
+.wc-ui .ingredient-links button::after {
+    content: "";
+    flex: 0 0 5px;
+    width: 5px;
+    height: 5px;
+    border-top: 1.5px solid currentColor;
+    border-right: 1.5px solid currentColor;
+    transform: rotate(45deg);
+    opacity: .8;
+}
+
+.wc-ui .ingredient-links button:hover {
+    background: rgba(82, 98, 61, .19);
+    border-color: rgba(67, 83, 51, .65);
+}
+
+/* Navigatie terug is ondergeschikt aan de inhoud en de primaire zoekactie. */
+.wc-ui .ingredient-back {
+    margin-bottom: 16px;
+}
+
+.wc-ui .ingredient-back button,
+.wc-ui .ingredient-back a,
+.wc-ui .ingredient-back a:visited {
+    display: inline-block;
+    border: 1px solid rgba(112, 73, 42, .25);
+    border-radius: 5px;
+    background: rgba(247, 226, 188, .35);
+    padding: 6px 11px;
+    color: var(--wc-muted);
+    font-size: .86rem;
+    line-height: 1.4;
+    text-align: left;
+    text-decoration: none;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+.wc-ui .ingredient-back button:hover,
+.wc-ui .ingredient-back a:hover {
+    color: var(--terracotta-donker);
+    background: rgba(247, 226, 188, .65);
+    border-color: rgba(112, 73, 42, .45);
+}
+
+.wc-ui .ingredient-back a:focus-visible {
+    outline: 2px solid var(--wc-olive);
+    outline-offset: 3px;
+}
+
+/* De actie om een ingrediënt daadwerkelijk aan de zoekopdracht toe te voegen. */
+.wc-ui .ingredient-search-action {
+    margin: 18px 0 0;
+}
+
+.wc-ui .ingredient-search-action button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid var(--terracotta-donker);
+    border-radius: 6px;
+    background: var(--terracotta-donker);
+    padding: 9px 14px;
+    color: #fff8ed;
+    font-size: .9rem;
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: left;
+}
+
+.wc-ui .ingredient-search-action button::after {
+    content: "";
+    flex: 0 0 6px;
+    width: 6px;
+    height: 6px;
+    border-top: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+    transform: rotate(45deg);
+}
+
+.wc-ui .ingredient-search-action button:hover {
+    background: #71351f;
+    border-color: #71351f;
+}
+
+.wc-ui .ingredient-photo {
+    margin: 0;
+    max-width: 350px;
+}
+
+.wc-ui .ingredient-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 5px solid #f7e9d1;
+    border-radius: 3px;
+    box-shadow: 0 3px 9px rgba(84, 55, 30, .20);
+    box-sizing: border-box;
+}
+
+.wc-ui .ingredient-photo figcaption {
+    margin-top: 5px;
+    font-size: .73rem;
+    color: var(--wc-muted);
+    text-align: center;
+}
+
+/* Receptspecifieke toepassing: een rustig accent in dezelfde aardetinten. */
+.wc-ui .ingredient-recipe-context {
+    max-width: 760px;
+    box-sizing: border-box;
+    border-left: 3px solid rgba(82, 98, 61, .55);
+    background: rgba(82, 98, 61, .06);
+    border-radius: 0 5px 5px 0;
+    margin-top: 20px;
+    padding: 12px 15px 13px;
+}
+
+.wc-ui .ingredient-recipe-context h2 {
+    margin: 0 0 9px;
+}
+
+.wc-ui .ingredient-recipe-context p {
+    margin: 0;
+}
+
+.wc-ui .ingredient-recipe-context .ingredient-links button {
+    background: rgba(82, 98, 61, .16);
+    border-color: rgba(67, 83, 51, .40);
+}
+
+.wc-ui .ingredient-recipe-context .ingredient-links button:hover {
+    background: rgba(82, 98, 61, .26);
+}
+
+.wc-ui .ingredient-scope {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 10px;
+}
+
+.wc-ui .ingredient-scope button {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 3px 0;
+    color: var(--wc-muted);
+    border-bottom: 2px solid transparent;
+}
+
+.wc-ui .ingredient-scope button.active {
+    color: var(--terracotta-donker);
+    border-bottom-color: var(--terracotta-donker);
+    font-weight: 600;
+}
+
+.wc-ui .ingredient-regions {
+    margin-top: 24px;
+    border-top: 1px solid var(--wc-line);
+}
+
+@media (max-width: 1000px) {
+    .wc-ui .ingredient-hero.has-photo {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 800px) {
+    .wc-ui .ingredient-page-nav {
+        order: -1;
+        display: block;
+    }
+
+    .wc-ui .ingredient-hero {
+        margin-bottom: 24px;
+    }
+}
+
+/* Aantallen in de ingrediëntenboom: dezelfde rechterkolom als het verfijnpaneel. */
+.wc-search-active .ingredient-page-nav .ontology-parent {
+    grid-template-columns: 12px minmax(0, 1fr) auto;
+}
+
+.wc-search-active .ingredient-page-nav .ontology-current {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 5px;
+    align-items: baseline;
+}
+
+.wc-search-active .ingredient-page-nav .ingredient-nav-count {
+    font-size: .73rem;
+    color: var(--wc-muted);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* Functienavigatie in dezelfde stijl als de ingrediëntfiche. */
+.wc-search-active .function-page-nav .function-overview-link {
+    margin-top: 12px;
+    padding-top: 8px;
+    border-top: 1px solid var(--wc-line);
+}
+
+.wc-search-active .function-page-nav .function-overview-link button {
+    padding: 7px 9px;
+    color: #435333;
+    border: 1px solid rgba(67, 83, 51, .28);
+    border-radius: 5px;
+    background: rgba(82, 98, 61, .09);
+    text-decoration: none;
+}
+
+.wc-search-active .function-page-nav .function-overview-link button:hover {
+    background: rgba(82, 98, 61, .19);
+}

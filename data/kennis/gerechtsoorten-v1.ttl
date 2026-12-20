@@ -1,0 +1,234 @@
+@prefix gt: <https://casnickoke.github.io/worldcuisine/id/gerechtsoort/> .
+@prefix wc: <https://casnickoke.github.io/worldcuisine/ontology/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# World Cuisine – gerechtsoorten, experiment 5C, 18 december 2026.
+# Ontwerp-ID’s blijven behouden. Geen ingrediëntenconcepten of -relaties gewijzigd.
+wc:gerechtsoortenSchema a skos:ConceptScheme ;
+    skos:prefLabel "World Cuisine – gerechtsoorten"@nl ;
+    dct:issued "2026-12-18" ;
+    skos:hasTopConcept gt:GT-01,
+        gt:GT-02,
+        gt:GT-03,
+        gt:GT-04,
+        gt:GT-05,
+        gt:GT-07,
+        gt:GT-08,
+        gt:GT-10,
+        gt:GT-11,
+        gt:GT-12,
+        gt:GT-13,
+        gt:GT-14,
+        gt:GT-15,
+        gt:GT-16,
+        gt:GT-17a,
+        gt:GT-18,
+        gt:GT-19,
+        gt:GT-20,
+        gt:GT-22,
+        gt:GT-23,
+        gt:GT-24,
+        gt:GT-25,
+        gt:GT-26,
+        gt:GT-27,
+        gt:GT-28,
+        gt:GT-29,
+        gt:GT-30,
+        gt:GT-32 .
+
+gt:GT-01 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-01" ;
+    skos:prefLabel "Maaltijdsoep"@nl ;
+    skos:scopeNote "Gerecht met een smaakdragende vloeibare basis en voldoende vullende bestanddelen om als hoofdmaaltijd te dienen. De vloeibare basis is wezenlijk voor zowel de smaak als de wijze waarop het gerecht wordt gegeten."@nl .
+
+gt:GT-02 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-02" ;
+    skos:prefLabel "Stoofgerecht"@nl ;
+    skos:scopeNote "Gerecht waarvan de centrale bestanddelen gedurende enige tijd op relatief lage temperatuur in een beperkte hoeveelheid vocht, saus of eigen kookvocht garen. Het stoven is kenmerkend voor de identiteit van het gerecht."@nl .
+
+gt:GT-03 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-03" ;
+    skos:prefLabel "Curry"@nl ;
+    skos:scopeNote "Gerecht dat behoort tot een culinaire currytraditie, waarbij een karakteristieke combinatie van specerijen en/of aromatische ingrediënten bepalend is voor het smaakprofiel. De aanwezigheid van specifieke specerijen, kokosmelk, een kruidenpasta of een vloeibare saus is geen noodzakelijke voorwaarde."@nl .
+
+gt:GT-04 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-04" ;
+    skos:prefLabel "Ovenschotel"@nl ;
+    skos:scopeNote "Samengesteld gerecht waarvan de centrale bestanddelen gezamenlijk als één geheel in de oven worden gegaard of afgebakken en vervolgens in die samenstelling worden gegeten, eventueel na toevoeging van garnering of andere afwerking. Het afzonderlijk bereiden van maaltijdcomponenten in de oven is onvoldoende om het gerecht als ovenschotel te classificeren."@nl .
+
+gt:GT-05 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-05" ;
+    skos:prefLabel "Hartige taart en pastei"@nl ;
+    skos:scopeNote "Gerecht waarbij een uit deeg bereide bodem met opstaande rand en/of een gedeeltelijke of volledige deegomhulling een hartige vulling bevat. De combinatie van deeg en vulling vormt een samenhangend geheel, waarbij het deeg na bereiding doorgaans een stevige, brosse, krokante of bladerige structuur heeft. Het gerecht kan als één groot geheel of in afzonderlijke porties worden bereid."@nl .
+
+gt:GT-07 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-07" ;
+    skos:prefLabel "Gevuld brood"@nl ;
+    skos:scopeNote "Gerecht bestaande uit brood of broodachtig deeg waarin een hartige vulling is opgenomen. Het deeg en de vulling vormen samen een geheel, waarbij de broodstructuur kenmerkend is voor de identiteit van het gerecht. Het deeg kan gerezen of ongerezen zijn en kan worden gebakken, gefrituurd of gestoomd."@nl .
+
+gt:GT-08 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-08" ;
+    skos:prefLabel "Gevulde deegknoedel"@nl ;
+    skos:scopeNote "Gerecht bestaande uit afzonderlijke deegpakketjes waarin een hartige vulling is ingesloten door een relatief dunne, doorgaans ongerezen deegomhulling. De deegomhulling heeft na bereiding veelal een soepele, pasta-achtige structuur in plaats van een broodachtige, brosse of bladerige structuur. De deegknoedels kunnen worden gekookt, gestoomd, gebakken of met een combinatie van deze technieken worden bereid."@nl .
+
+gt:GT-10 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-10" ;
+    skos:prefLabel "Hartige pannenkoek"@nl ;
+    skos:scopeNote "Gerecht waarbij een platte, door het bakken van beslag verkregen bereiding een identiteitsbepalend onderdeel van de hoofdmaaltijd vormt. Hartige ingrediënten kunnen in het beslag worden verwerkt, tijdens het bakken worden toegevoegd of na het bakken als beleg of vulling worden aangebracht."@nl .
+
+gt:GT-11 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-11" ;
+    skos:prefLabel "Rijstgerecht"@nl ;
+    skos:scopeNote "Gerecht waarin rijst een identiteitsbepalende maaltijdcomponent vormt. De rijst kan gezamenlijk met andere ingrediënten worden bereid of afzonderlijk worden bereid en vervolgens met andere componenten tot het gerecht worden samengevoegd. Gerechten waarbij rijst uitsluitend als bijgerecht wordt geserveerd, vallen hier niet onder."@nl .
+
+gt:GT-12 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-12" ;
+    skos:prefLabel "Pasta- en noedelgerecht"@nl ;
+    skos:scopeNote "Gerecht waarin pasta of noedels een identiteitsbepalende maaltijdcomponent vormen. De pasta of noedels kunnen gezamenlijk met andere ingrediënten worden bereid of afzonderlijk worden bereid en vervolgens met andere componenten tot het gerecht worden samengevoegd. Gerechten waarbij pasta of noedels uitsluitend als bijgerecht worden geserveerd, vallen hier niet onder."@nl .
+
+gt:GT-13 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-13" ;
+    skos:prefLabel "Roerbakgerecht"@nl ;
+    skos:scopeNote "Gerecht waarbij centrale bestanddelen gedurende relatief korte tijd op hoge temperatuur en onder regelmatig omscheppen worden gebakken, doorgaans in een beperkte hoeveelheid vet. Deze bereidingswijze is bepalend voor de identiteit van het gerecht en de eigenschappen van de gegaarde bestanddelen. Het roerbakken van uitsluitend ondersteunende ingrediënten of bijgerechten is onvoldoende voor deze classificatie."@nl .
+
+gt:GT-14 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-14" ;
+    skos:prefLabel "Grillgerecht"@nl ;
+    skos:scopeNote "Gerecht waarbij een of meer centrale bestanddelen door directe stralingswarmte of contact met een sterk verhit grilloppervlak worden gegaard en/of gebruind, waarbij de grillbereiding bepalend is voor de identiteit van het gerecht. Het grillen kan plaatsvinden boven houtskool, op een barbecue, onder een ovengrill of in een grillpan. Het uitsluitend grillen van bijgerechten of garneringen, of het kort grillen als afwerkingsstap, is onvoldoende voor deze classificatie."@nl .
+
+gt:GT-15 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-15" ;
+    skos:prefLabel "Braad- en roostergerecht"@nl ;
+    skos:scopeNote "Gerecht waarbij een of meer centrale bestanddelen door droge warmte worden gegaard in aanwezigheid van toegevoegd of uit de bestanddelen zelf vrijkomend vet. Bruining van de buitenzijde en de ontwikkeling van braad- en roosteraroma's zijn kenmerkend voor de identiteit van het gerecht. Het braden of roosteren kan plaatsvinden in een oven, pan of aan een spit. Het kort aanbraden als voorbereiding op een andere kenmerkende bereidingswijze, of het uitsluitend roosteren als afwerkingsstap, is onvoldoende voor deze classificatie."@nl .
+
+gt:GT-16 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-16" ;
+    skos:prefLabel "Gerecht met krokante buitenlaag"@nl ;
+    skos:scopeNote "Gerecht waarbij een of meer centrale bestanddelen worden gekenmerkt door een krokante buitenlaag die ontstaat door het aanbrengen en garen van een paneerlaag, beslaglaag of andere omhulling, dan wel door een specifiek op krokantheid gerichte bewerking en garing van de eigen buitenlaag. De krokante buitenlaag is bepalend voor de identiteit en eetervaring van het gerecht. Krokantheid die uitsluitend als bijkomend effect van bakken of roosteren ontstaat, is onvoldoende."@nl .
+
+gt:GT-17a a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-17a" ;
+    skos:prefLabel "Gehaktgerecht"@nl ;
+    skos:scopeNote "Gerecht waarbij uit gehakt vlees of vis afzonderlijke porties worden gevormd en gegaard, waarbij de gevormde gehaktbereiding een identiteitsbepalende maaltijdcomponent vormt. De porties kunnen verschillende vormen hebben, zoals balletjes, rolletjes en schijven. Gerechten waarbij gehakt uitsluitend rul wordt gebakken of als vulling wordt gebruikt, vallen hier niet onder."@nl .
+
+gt:GT-18 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-18" ;
+    skos:prefLabel "Stamppot en pureegerecht"@nl ;
+    skos:scopeNote "Gerecht waarbij een of meer door stampen, prakken of pureren verwerkte plantaardige ingrediënten een identiteitsbepalende maaltijdcomponent vormen. Deze ingrediënten kunnen onderling worden gecombineerd, worden gemengd met dierlijke ingrediënten of worden gecombineerd met afzonderlijk bereide maaltijdcomponenten. Gerechten waarbij een puree uitsluitend als bijgerecht wordt geserveerd, vallen hier niet onder. Interpretatie: puree uitsluitend als saus- of soepbasis, vulling of bindmiddel is onvoldoende."@nl .
+
+gt:GT-19 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-19" ;
+    skos:prefLabel "Maaltijdsalade"@nl ;
+    skos:scopeNote "Gerecht waarbij een combinatie van doorgaans afzonderlijk herkenbare ingrediënten, rauw en/of gegaard, gezamenlijk een salade vormt die als hoofdmaaltijd wordt gegeten. De ingrediënten kunnen worden gemengd of naast elkaar worden gerangschikt en eventueel worden gecombineerd met een dressing of saus. De salade kan koud, lauwwarm of warm worden gegeten. Een begeleidende salade of een combinatie van afzonderlijke maaltijdcomponenten op een identiteitsbepalende zetmeelbodem is onvoldoende voor deze classificatie."@nl .
+
+gt:GT-20 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-20" ;
+    skos:prefLabel "Gemarineerd rauw visgerecht"@nl ;
+    skos:scopeNote "Gerecht waarbij ongegaarde vis en/of zeevruchten in combinatie met een marinade of dressing een identiteitsbepalende maaltijdcomponent vormen. De marinade kan zure bestanddelen bevatten die de structuur en eigenschappen van de vis of zeevruchten veranderen zonder verhitting."@nl .
+
+gt:GT-22 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-22" ;
+    skos:prefLabel "Gerecht gegaard in een pakket"@nl ;
+    skos:scopeNote "Gerecht waarbij een of meer centrale bestanddelen vóór het garen worden verpakt in een eetbare of niet-eetbare omhulling, bijvoorbeeld van koolbladeren, wijnbladeren, bananenbladeren of aluminiumfolie. De omhulling creëert een eigen bereidingsomgeving waarin vocht, warmte en aroma's grotendeels behouden blijven. Het garen in het pakket is bepalend voor de identiteit van het gerecht. Het uitsluitend verpakken voor transport, presentatie of warmhouden valt hier niet onder."@nl .
+
+gt:GT-23 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-23" ;
+    skos:prefLabel "Broodgerecht"@nl ;
+    skos:scopeNote "Gerecht waarbij brood, platbrood of een vergelijkbare broodachtige bereiding in combinatie met andere ingrediënten een identiteitsbepalende maaltijdcomponent vormt. Het brood kan dienen als drager, omhulling, serveerondergrond of hulpmiddel voor het opscheppen van andere maaltijdcomponenten. Brood en overige ingrediënten kunnen afzonderlijk of gezamenlijk worden bereid. Brood dat uitsluitend als bijgerecht wordt geserveerd, valt hier niet onder."@nl .
+
+gt:GT-24 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-24" ;
+    skos:prefLabel "Stoommaaltijd"@nl ;
+    skos:scopeNote "Gerecht waarbij meerdere centrale maaltijdcomponenten gezamenlijk in een afgesloten, vochtige bereidingsomgeving worden gegaard, waarbij stoom een wezenlijke rol speelt in de warmteoverdracht. Het gezamenlijk garen van de maaltijdcomponenten is kenmerkend voor de identiteit van het gerecht."@nl .
+
+gt:GT-25 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-25" ;
+    skos:prefLabel "Kaasgerecht"@nl ;
+    skos:scopeNote "Gerecht waarin kaas een identiteitsbepalende maaltijdcomponent vormt, zelfstandig of als wezenlijk bestanddeel van een vulling, saus, omhulling of andere geïntegreerde bereiding. De kaas kan koud, verwarmd of gesmolten worden toegepast. Gerechten waarbij kaas uitsluitend als smaakaccent, garnering, ondersteunend ingrediënt of ondergeschikt bijgerecht wordt gebruikt, vallen hier niet onder."@nl .
+
+gt:GT-26 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-26" ;
+    skos:prefLabel "Polenta-achtig gerecht"@nl ;
+    skos:scopeNote "Gerecht waarin een door het garen van zetmeelrijk meel (zoals maïsmeel, cassavemeel of gierstmeel) in vocht verkregen zachte, stevige of elastische massa een identiteitsbepalende maaltijdcomponent vormt. Deze bereiding kan worden gecombineerd met afzonderlijk bereide maaltijdcomponenten. Gerechten waarbij het meel uitsluitend als bindmiddel, paneermiddel of ondersteunend ingrediënt wordt gebruikt, vallen hier niet onder."@nl .
+
+gt:GT-27 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-27" ;
+    skos:prefLabel "Driecomponentenmaaltijd"@nl ;
+    skos:scopeNote "Gerecht waarbij een zetmeelcomponent, een groentecomponent en een eiwitcomponent afzonderlijk herkenbare en doorgaans afzonderlijk bereide centrale maaltijdcomponenten vormen. De combinatie van deze drie typen, die min of meer gelijkwaardig zijn, is bepalend voor de uiteindelijke maaltijdstructuur. De culinaire rol binnen het specifieke gerecht is leidend, niet uitsluitend de taxonomische of voedingskundige classificatie. De aanwezigheid van drie typen ingrediënten in een geïntegreerde bereiding of van ondergeschikte bijgerechten is onvoldoende."@nl .
+
+gt:GT-28 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-28" ;
+    skos:prefLabel "Aardappelachtig gerecht"@nl ;
+    skos:scopeNote "Gerecht waarin aardappelen of culinair vergelijkbare zetmeelrijke plantaardige ingrediënten (zoals zoete aardappel, yam, taro, cassave en groene bakbanaan) een identiteitsbepalende maaltijdcomponent vormen. Deze ingrediënten kunnen gezamenlijk met andere ingrediënten worden bereid of afzonderlijk worden bereid en vervolgens met andere componenten tot het gerecht worden samengevoegd. Gerechten waarbij deze ingrediënten uitsluitend als bijgerecht worden geserveerd, vallen hier niet onder. Bereidingen waarbij de kenmerkende maaltijdcomponent wordt verkregen door het garen van meel in vocht, zoals Fufu van cassavemeel, worden afzonderlijk geclassificeerd."@nl .
+
+gt:GT-29 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-29" ;
+    skos:prefLabel "Peulvruchtengerecht"@nl ;
+    skos:scopeNote "Gerecht waarin peulvruchten een identiteitsbepalende maaltijdcomponent vormen. Gerechten waarbij peulvruchten uitsluitend als bijgerecht, smaakmaker of ondersteunend bestanddeel worden gebruikt, vallen hier niet onder."@nl .
+
+gt:GT-30 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-30" ;
+    skos:prefLabel "Couscousachtig gerecht"@nl ;
+    skos:scopeNote "Gerecht waarin een bereiding van losse, zetmeelrijke korrels een identiteitsbepalende maaltijdcomponent vormt, vergelijkbaar met de culinaire toepassing van couscous. De korrels kunnen bestaan uit hele of gebroken graankorrels of uit gevormde korrels, bijvoorbeeld van tarwe of cassave. Rijstgerechten, pasta- en noedelgerechten en polenta-achtige gerechten worden afzonderlijk geclassificeerd. Gerechten waarbij de korrelbereiding uitsluitend als bijgerecht wordt geserveerd, vallen hier niet onder."@nl .
+
+gt:GT-32 a skos:Concept ;
+    skos:inScheme wc:gerechtsoortenSchema ;
+    skos:topConceptOf wc:gerechtsoortenSchema ;
+    skos:notation "GT-32" ;
+    skos:prefLabel "Knoedelgerecht"@nl ;
+    skos:scopeNote "Gerecht waarbij uit een zetmeelrijke deegmassa afzonderlijke ongevulde porties worden gevormd en door koken of stomen worden gegaard. De knoedels vormen een identiteitsbepalende maaltijdcomponent. De deegmassa kan onder andere worden bereid uit meel, aardappelen of brood en kan gerezen of ongerezen zijn. De knoedels kunnen in hun geheel of in plakken worden geserveerd. Gevulde deegknoedels worden afzonderlijk geclassificeerd onder GT-08."@nl .

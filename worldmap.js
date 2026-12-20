@@ -11,16 +11,7 @@ async function laadWereldkaart() {
         document.getElementById("world-map").innerHTML = svgTekst;
         maakKaartInteractief();
 
-        // Herstel de regio vanuit de URL
-        const parameters = new URLSearchParams(window.location.search);
-        const regio = parameters.get('regio');
-
-        if (regio && Object.prototype.hasOwnProperty.call(continenten, regio)) {
-            geselecteerdeRegio = regio;
-            lichtContinentOp(regio, true);
-            toonRegioInfo(regio);
-            toonRecepten(regio);
-        }
+        document.dispatchEvent(new CustomEvent('wc-map-ready'));
         pasSidebarHoogteAan();
     
     } catch (error) {
@@ -1143,75 +1134,32 @@ function vindLanden(landcode) {
 }
 
 function maakKaartInteractief() {
-    Object.entries(continenten).forEach(
-        function ([continentNaam, landcodes]) {
-
-            landcodes.forEach(function (landcode) {
-
-			const landen = vindLanden(landcode);
-			
-			if (landen.length === 0) {
-    			console.warn(
-        			"Land niet gevonden in SVG:", landcode
-    		);
-
-    		return;
-			}
-
-			landen.forEach(function (land) {
-
-                land.dataset.continent = continentNaam;
-                land.dataset.werelddeel = werelddeelPerRegio[continentNaam];
-
-                land.dataset.origineleKleur =
-                    kleuren[continentNaam];    			
-                land.style.fill = kleuren[continentNaam];
-                // Deelgebieden hebben een vulkleurige haarlijn: voorkomt witte
-                // naden zonder provinciegrenzen zichtbaar te maken.
-                if (land.dataset.worldcuisineRegion === 'amazonegebied' ||
-                    land.dataset.worldcuisineRegion === 'chili-patagonie') {
-                    land.style.stroke = kleuren[continentNaam];
+    Object.entries(continenten).forEach(([regio, landcodes]) => {
+        let keyboardEntry = false;
+        landcodes.forEach(landcode => {
+            vindLanden(landcode).forEach(land => {
+                land.dataset.continent = regio;
+                land.dataset.werelddeel = werelddeelPerRegio[regio];
+                land.dataset.reg = 'reg:' + regio;
+                land.dataset.origineleKleur = kleuren[regio];
+                land.style.fill = kleuren[regio];
+                if (land.dataset.worldcuisineRegion === 'amazonegebied' || land.dataset.worldcuisineRegion === 'chili-patagonie') land.style.stroke = kleuren[regio];
+                land.style.cursor = 'pointer';
+                if (!keyboardEntry) {
+                    land.setAttribute('tabindex','0');
+                    land.setAttribute('role','button');
+                    land.setAttribute('aria-label',regioBeschrijving[regio]?.titel || regio);
+                    keyboardEntry = true;
                 }
-    			land.style.cursor = "pointer";
-    			land.style.transition = "filter 0.2s ease, opacity 0.2s ease";
+            });
+        });
+    });
+}
 
-				land.addEventListener("mouseenter", function () {
-        			lichtContinentOp(continentNaam, true);
-        			
-        			toonRegioInfo(continentNaam);
-				});
-
-                land.addEventListener("mouseleave", function () {
-                    if (continentNaam !== geselecteerdeRegio) {
-                        lichtContinentOp(continentNaam, false);
-                    }
-
-                    if (geselecteerdeRegio) {
-                        toonRegioInfo(geselecteerdeRegio);
-                    }
-                });                    			
-
-                land.addEventListener("click", function () {
-
-                    const vorigeRegio = geselecteerdeRegio;
-
-                    geselecteerdeRegio = continentNaam;
-
-                    if (
-                        vorigeRegio &&
-                        vorigeRegio !== geselecteerdeRegio
-                    ) {
-                        lichtContinentOp(vorigeRegio, false);
-                    }
-
-                    lichtContinentOp(geselecteerdeRegio, true);
-
-                    toonRegioInfo(continentNaam);
-                    toonRecepten(continentNaam);
-                });				
-			});
-		});
-	});
+function herstelRegioIntro() {
+    document.querySelector('.featured-region')?.classList.remove('has-region');
+    const visual=document.getElementById('regionVisual');
+    if(visual) visual.hidden=true;
 }
 
 function donkereKleur(hex, percentage) {
@@ -1408,85 +1356,6 @@ function toonRegioInfo(continentNaam) {
     toonRegioFoto(continentNaam);
 }
 
-/* Receptkaarten: zowel selectie van een regio als een gevarieerde startpagina. */
-function maakReceptkaart(sleutel, regioLabel = "") {
-    const recept = recepten[sleutel];
-    if (!recept) return "";
-
-    const label = regioLabel
-        ? `<span class="recept-card-region">${regioLabel}</span>`
-        : "";
-
-    return `
-    <a class="recept-card" href="${recept.url}${geselecteerdeRegio ? 
-        '&regio=' + encodeURIComponent(geselecteerdeRegio) : ''}">
-            <div class="recept-card-photo">
-                <img src="${recept.afbeelding}" alt="${recept.titel}" loading="lazy">
-            </div>
-            <div class="recept-card-content">
-                ${label}
-                <h3>${recept.titel}</h3>
-                <p>${recept.korteBeschrijving}</p>
-            </div>
-        </a>
-    `;
-}
-
-function toonReceptKaarten(sleutels, titel, regioLabels = {}) {
-    const titelElement = document.getElementById("receptTitel");
-    const container = document.getElementById("receptenContainer");
-    if (!container) return;
-
-    const html = sleutels
-        .map(sleutel => maakReceptkaart(sleutel, regioLabels[sleutel] || ""))
-        .join("");
-
-    if (!html.trim()) {
-        container.style.display = "none";
-        container.innerHTML = "";
-        if (titelElement) titelElement.style.display = "none";
-        return;
-    }
-
-    if (titelElement) {
-        titelElement.textContent = titel;
-        titelElement.style.display = "block";
-    }
-    container.innerHTML = html;
-    container.style.display = "grid";
-}
-
-function toonRecepten(regioNaam) {
-    receptenGereed.then(() => {
-        const regio = regioBeschrijving[regioNaam];
-        const namen = regioRecepten[regioNaam] || [];
-        toonReceptKaarten(namen, regio ? `Gerechten uit ${regio.titel}` : "Gerechten uit de wereld");
-    }).catch(() => {});
-}
-
-function toonWereldRecepten() {
-    // Vier bestaande recepten, elk uit een andere culinaire regio.
-    toonReceptKaarten(
-        ["rendang", "paella", "jollofRice", "ceviche"],
-        "Vier smaken uit de wereld",
-        {
-            rendang: "Maleis-Indonesisch",
-            paella: "Zuid-Europa",
-            jollofRice: "West-Afrika",
-            ceviche: "Andes"
-        }
-    );
-}
-
-document.addEventListener("DOMContentLoaded", () => {
-    receptenGereed.then(() => {
-        const regio = new URLSearchParams(window.location.search).get('regio');
-        if (!regio || !Object.prototype.hasOwnProperty.call(continenten, regio)) {
-            toonWereldRecepten();
-        }
-    }).catch(() => {});
-});
-
 function pasSidebarHoogteAan() {
     const kaart = document.getElementById("world-map");
     const sidebar = document.querySelector(".sidebar");
@@ -1501,3 +1370,4 @@ function pasSidebarHoogteAan() {
 }
 
 window.addEventListener("resize", pasSidebarHoogteAan);
+

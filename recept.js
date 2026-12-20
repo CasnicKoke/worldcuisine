@@ -192,6 +192,53 @@ function toonRecept(data) {
     });
   }
   receptElement.append(artikel);
+  verrijkIngrediënten(receptSleutel,artikel,data);
+}
+
+// De oorspronkelijke receptregels blijven altijd zichtbaar; verrijking is optioneel.
+async function verrijkIngrediënten(id, artikel, data) {
+  try {
+    const response = await fetch('data/zoeken/index-v1.json');
+    if (!response.ok) return;
+    const index = await response.json();
+    const rows = index.recipes?.[id]?.rows || [];
+    const key = text => String(text).normalize('NFC').trim().replace(/\s+/g,' ');
+    const byLine = new Map();
+    for (const row of rows) {
+      const k = key(row.text);
+      if (!byLine.has(k)) byLine.set(k, new Set());
+      byLine.get(k).add(row.i);
+    }
+    function ingredientHref(concept) {
+      return 'worldmap.html#concept=' + encodeURIComponent(concept) + '&recept=' + encodeURIComponent(id);
+    }
+    artikel.querySelectorAll('.ingredients-list li:not(.ingredient-group-heading)').forEach(li => {
+      const original=li.textContent;
+      const keys=[...(byLine.get(key(original))||[])].filter(k=>index.concepts?.[k]);
+      if(keys.length===1) {
+        const a=element('a','wc-ingredient-link',original);
+        a.href=ingredientHref(keys[0]);
+        a.title='Bekijk '+index.concepts[keys[0]].label+' in World Cuisine';
+        li.replaceChildren(a);
+      } else if(keys.length>1) {
+        const links=element('span','wc-ingredient-links');
+        for(const k of keys) {
+          const a=element('a','wc-ingredient-link',index.concepts[k].label);
+          a.href=ingredientHref(k);links.append(a);
+        }
+        li.append(links);
+      }
+    });
+    const tags=element('div','wc-recipe-tags');
+    for(const k of [...(index.recipes?.[id]?.types||[]), ...(Array.isArray(data.regios)?data.regios.map(r=>'reg:'+r):[])]) {
+      if(!index.concepts?.[k])continue;
+      const a=element('a','wc-recipe-tag',index.concepts[k].label);
+      a.href=ingredientHref(k);tags.append(a);
+    }
+    if(tags.children.length) artikel.querySelector('.recipe-intro')?.append(tags);
+  } catch(error) {
+    console.warn('World Cuisine: kennislinks niet beschikbaar; origineel recept blijft bruikbaar.',error);
+  }
 }
 
 async function start() {
@@ -212,3 +259,4 @@ async function start() {
 }
 
 start();
+
